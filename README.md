@@ -41,6 +41,8 @@ O mapa do código, os testes e as pendências estão em [app/README.md](app/READ
 
 O Downly é para uso pessoal, com conteúdo que você tem direito de baixar. Os termos desses sites restringem downloads. O projeto não tem ligação com YouTube, Instagram, X ou Pinterest.
 
-## Componentes de terceiros
+## Licença
+
+O código do Downly está sob a [licença MIT](LICENSE). Os componentes de terceiros seguem as licenças deles:
 
 yt-dlp (Unlicense), ffmpeg e ffprobe (GPLv3), deno (MIT) e a fonte Quicksand (OFL). Origem, versões e obrigações em [app/Ferramentas/LICENCAS.md](app/Ferramentas/LICENCAS.md).
