@@ -23,6 +23,12 @@ No Instagram, X e Pinterest, só posts públicos: o app não usa contas nem cook
 
 Mac com chip Apple e macOS 15 ou mais novo.
 
+## Baixar
+
+1. Baixe o `.dmg` da [versão mais recente](https://github.com/raylsons/downly/releases/latest) e arraste o Downly para Aplicativos.
+2. Abra o Downly. Na primeira vez o macOS bloqueia, porque o app não é notarizado pela Apple.
+3. Vá em Ajustes do Sistema → Privacidade e Segurança e clique em “Abrir Mesmo Assim”. Só é preciso fazer isso uma vez.
+
 ## Compilar
 
 Precisa do Xcode e do [XcodeGen](https://github.com/yonaskolb/XcodeGen) (`brew install xcodegen`).
@@ -32,8 +38,6 @@ app/gerar-app.sh
 ```
 
 O script baixa yt-dlp, ffmpeg, ffprobe e deno nas versões fixadas, confere as somas SHA-256, compila e deixa o app em `app/Entrega/Downly.app`. O app pronto não depende do Homebrew.
-
-Como o app não é notarizado pela Apple, a primeira abertura em outro Mac exige “Abrir Mesmo Assim” em Ajustes do Sistema → Privacidade e Segurança.
 
 O mapa do código, os testes e as pendências estão em [app/README.md](app/README.md).
 
