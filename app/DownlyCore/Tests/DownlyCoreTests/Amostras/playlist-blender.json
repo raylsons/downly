@@ -1,0 +1,404 @@
+{
+ "id": "PLav47HAVZMjnTFVZL-aImCQIC0uLZtNCz",
+ "title": "Blender Open Movies",
+ "channel": "Blender Studio",
+ "uploader": "Blender Studio",
+ "webpage_url": "https://www.youtube.com/playlist?list=PLav47HAVZMjnTFVZL-aImCQIC0uLZtNCz",
+ "availability": "public",
+ "release_year": null,
+ "_type": "playlist",
+ "extractor_key": "YoutubeTab",
+ "playlist_count": 18,
+ "modified_date": "20260914",
+ "description": "Watch all the films made by Blender!",
+ "thumbnails": [
+  {
+   "url": "https://i.ytimg.com/vi/39h7ZJbRcsw/hqdefault.jpg?sqp=-oaymwEWCKgBEF5IWvKriqkDCQgBFQAAiEIYAQ==&rs=AOn4CLABzxzatqiJpKrbgHRrGgkY0QOUhw",
+   "width": 168,
+   "height": 94
+  },
+  {
+   "url": "https://i.ytimg.com/vi/39h7ZJbRcsw/hqdefault.jpg?sqp=-oaymwEWCMQBEG5IWvKriqkDCQgBFQAAiEIYAQ==&rs=AOn4CLCckzmN0mqlHWpfs5E3w61LaVL66A",
+   "width": 196,
+   "height": 110
+  },
+  {
+   "url": "https://i.ytimg.com/vi/39h7ZJbRcsw/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAHJVLvBoa027jkjtzUwMODkDLNiQ",
+   "width": 246,
+   "height": 138
+  },
+  {
+   "url": "https://i.ytimg.com/vi/39h7ZJbRcsw/hqdefault.jpg?sqp=-oaymwEXCNACELwBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDi4GaZEf18OWXETBCkAfEl0En2KQ",
+   "width": 336,
+   "height": 188
+  }
+ ],
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "id": "39h7ZJbRcsw",
+   "url": "https://www.youtube.com/watch?v=39h7ZJbRcsw",
+   "title": "OVERGROWN - Blender Feature Film (Teaser)",
+   "duration": 82,
+   "channel": "Blender Studio",
+   "uploader": "Blender Studio",
+   "creators": [
+    "Blender Studio",
+    "Blender"
+   ],
+   "live_status": null,
+   "availability": null,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/39h7ZJbRcsw/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD2yx2yh2Sq2SOLvuYAnatxdei-ag",
+     "width": 336,
+     "height": 188
+    }
+   ]
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "id": "l5OZu-IrXpw",
+   "url": "https://www.youtube.com/watch?v=l5OZu-IrXpw",
+   "title": "SINGULARITY - Painterly Space Adventure",
+   "duration": 391,
+   "channel": "Blender Studio",
+   "uploader": "Blender Studio",
+   "creators": [
+    "Blender Studio",
+    "Blender"
+   ],
+   "live_status": null,
+   "availability": null,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/l5OZu-IrXpw/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBmuYyT41Irbhyhvy0YTx_4NYmZ-w",
+     "width": 336,
+     "height": 188
+    }
+   ]
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "id": "nV_awXI9XJY",
+   "url": "https://www.youtube.com/watch?v=nV_awXI9XJY",
+   "title": "Project Gold - Blender Stylized Rendering Showcase",
+   "duration": 261,
+   "channel": "Blender Studio",
+   "uploader": "Blender Studio",
+   "creators": null,
+   "live_status": null,
+   "availability": null,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/nV_awXI9XJY/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAB3j0AJ9H619hBrufEIutnTyWT3w",
+     "width": 336,
+     "height": 188
+    }
+   ]
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "id": "u9lj-c29dxI",
+   "url": "https://www.youtube.com/watch?v=u9lj-c29dxI",
+   "title": "WING IT! - Blender Open Movie",
+   "duration": 238,
+   "channel": "Blender Studio",
+   "uploader": "Blender Studio",
+   "creators": null,
+   "live_status": null,
+   "availability": null,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/u9lj-c29dxI/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBLlx29mSp4M7Np3brCqHVy9cGlMg",
+     "width": 336,
+     "height": 188
+    }
+   ]
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "id": "UXqq0ZvbOnk",
+   "url": "https://www.youtube.com/watch?v=UXqq0ZvbOnk",
+   "title": "CHARGE - Blender Open Movie",
+   "duration": 263,
+   "channel": "Blender Studio",
+   "uploader": "Blender Studio",
+   "creators": null,
+   "live_status": null,
+   "availability": null,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/UXqq0ZvbOnk/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCQzYhr0LWGE9SjUAuXqaKib9VfsA",
+     "width": 336,
+     "height": 188
+    }
+   ]
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "id": "_cMxraX_5RE",
+   "url": "https://www.youtube.com/watch?v=_cMxraX_5RE",
+   "title": "Sprite Fright - Blender Open Movie",
+   "duration": 630,
+   "channel": "Blender Studio",
+   "uploader": "Blender Studio",
+   "creators": null,
+   "live_status": null,
+   "availability": null,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/_cMxraX_5RE/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCXFJ-H4S6TXHdUeA4VSNqOaygylA",
+     "width": 336,
+     "height": 188
+    }
+   ]
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "id": "PVGeM40dABA",
+   "url": "https://www.youtube.com/watch?v=PVGeM40dABA",
+   "title": "Coffee Run - Blender Open Movie",
+   "duration": 185,
+   "channel": "Blender Studio",
+   "uploader": "Blender Studio",
+   "creators": null,
+   "live_status": null,
+   "availability": null,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/PVGeM40dABA/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBtpaNIQTjswcv63aRSS4wivGNWdg",
+     "width": 336,
+     "height": 188
+    }
+   ]
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "id": "WhWc3b3KhnY",
+   "url": "https://www.youtube.com/watch?v=WhWc3b3KhnY",
+   "title": "Spring - Blender Open Movie",
+   "duration": 465,
+   "channel": "Blender Studio",
+   "uploader": "Blender Studio",
+   "creators": null,
+   "live_status": null,
+   "availability": null,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/WhWc3b3KhnY/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDcJzC61Jo7WuOHvHNU7_wuatiC_w",
+     "width": 336,
+     "height": 188
+    }
+   ]
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "id": "apiu3pTIwuY",
+   "url": "https://www.youtube.com/watch?v=apiu3pTIwuY",
+   "title": "The Daily Dweebs - 8K UHD Stereoscopic 3D",
+   "duration": 61,
+   "channel": "Blender Studio",
+   "uploader": "Blender Studio",
+   "creators": null,
+   "live_status": null,
+   "availability": null,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/apiu3pTIwuY/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA5USqT6xmRysfgN3wnj357E3NpjQ",
+     "width": 336,
+     "height": 188
+    }
+   ]
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "id": "mN0zPOpADL4",
+   "url": "https://www.youtube.com/watch?v=mN0zPOpADL4",
+   "title": "Agent 327: Operation Barbershop",
+   "duration": 232,
+   "channel": "Blender Studio",
+   "uploader": "Blender Studio",
+   "creators": null,
+   "live_status": null,
+   "availability": null,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/mN0zPOpADL4/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBAhU3bKZPXBe6z2fOPC3Kq5vDWKQ",
+     "width": 336,
+     "height": 188
+    }
+   ]
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "id": "SkVqJ1SGeL0",
+   "url": "https://www.youtube.com/watch?v=SkVqJ1SGeL0",
+   "title": "Caminandes 3: Llamigos",
+   "duration": 151,
+   "channel": "Blender",
+   "uploader": "Blender",
+   "creators": null,
+   "live_status": null,
+   "availability": null,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/SkVqJ1SGeL0/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBZjnLzLRlfdFVI7KK57OR_rExYng",
+     "width": 336,
+     "height": 188
+    }
+   ]
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "id": "lqiN98z6Dak",
+   "url": "https://www.youtube.com/watch?v=lqiN98z6Dak",
+   "title": "Glass Half - Blender animated cartoon",
+   "duration": 194,
+   "channel": "Blender",
+   "uploader": "Blender",
+   "creators": null,
+   "live_status": null,
+   "availability": null,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/lqiN98z6Dak/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDiUy3NiFC4rfaDtJUMTQ0aNJNfJg",
+     "width": 336,
+     "height": 188
+    }
+   ]
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "id": "Y-rmzh0PI3c",
+   "url": "https://www.youtube.com/watch?v=Y-rmzh0PI3c",
+   "title": "Cosmos Laundromat - First Cycle. Official Blender Foundation release.",
+   "duration": 731,
+   "channel": "Blender",
+   "uploader": "Blender",
+   "creators": null,
+   "live_status": null,
+   "availability": null,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/Y-rmzh0PI3c/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAAoA3I39Ee215ODcTJQZV8ODLk4w",
+     "width": 336,
+     "height": 188
+    }
+   ]
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "id": "Z4C82eyhwgU",
+   "url": "https://www.youtube.com/watch?v=Z4C82eyhwgU",
+   "title": "\"Caminandes 2: Gran Dillama\" - Blender Animated Short",
+   "duration": 147,
+   "channel": "Blender",
+   "uploader": "Blender",
+   "creators": null,
+   "live_status": null,
+   "availability": null,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/Z4C82eyhwgU/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLClg3FPXt6lBGYVECSLOYXCDp7xuw",
+     "width": 336,
+     "height": 188
+    }
+   ]
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "id": "R6MlUcmOul8",
+   "url": "https://www.youtube.com/watch?v=R6MlUcmOul8",
+   "title": "Tears of Steel - Blender VFX Open Movie",
+   "duration": 735,
+   "channel": "Blender",
+   "uploader": "Blender",
+   "creators": null,
+   "live_status": null,
+   "availability": null,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/R6MlUcmOul8/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDRNruDgfpHiizmhR1iXJvX3CkcBw",
+     "width": 336,
+     "height": 188
+    }
+   ]
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "id": "eRsGyueVLvQ",
+   "url": "https://www.youtube.com/watch?v=eRsGyueVLvQ",
+   "title": "Sintel - Open Movie by Blender Foundation",
+   "duration": 888,
+   "channel": "Blender",
+   "uploader": "Blender",
+   "creators": null,
+   "live_status": null,
+   "availability": null,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/eRsGyueVLvQ/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB2qqvrDCJDt3VrOWbESqL3fuyjww",
+     "width": 336,
+     "height": 188
+    }
+   ]
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "id": "YE7VzlLtp-4",
+   "url": "https://www.youtube.com/watch?v=YE7VzlLtp-4",
+   "title": "Big Buck Bunny",
+   "duration": 597,
+   "channel": "Blender",
+   "uploader": "Blender",
+   "creators": null,
+   "live_status": null,
+   "availability": null,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/YE7VzlLtp-4/hqdefault.jpg?sqp=-oaymwE2CNACELwBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhlIFsoUjAP&rs=AOn4CLCqasxQdgKhaYcQTM-zXUKdahe4mA",
+     "width": 336,
+     "height": 188
+    }
+   ]
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "id": "TLkA0RELQ1g",
+   "url": "https://www.youtube.com/watch?v=TLkA0RELQ1g",
+   "title": "Elephants Dream",
+   "duration": 655,
+   "channel": "Blender",
+   "uploader": "Blender",
+   "creators": null,
+   "live_status": null,
+   "availability": null,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/TLkA0RELQ1g/hqdefault.jpg?sqp=-oaymwE2CNACELwBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhyIFkoOTAP&rs=AOn4CLBFs4mWpDeI8wALF2MlYfVHLIUrSg",
+     "width": 336,
+     "height": 188
+    }
+   ]
+  }
+ ]
+}

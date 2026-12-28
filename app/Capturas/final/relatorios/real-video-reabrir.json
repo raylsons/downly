@@ -1,0 +1,43 @@
+{
+  "falhas" : [
+
+  ],
+  "ok" : true,
+  "passos" : [
+    {
+      "itens" : [
+        {
+          "estado" : "paused",
+          "id" : "BD707F98-6EF2-4E4A-B315-A798D67D8938",
+          "restaurado" : true
+        }
+      ],
+      "passo" : "reabrir",
+      "segundos" : 0,
+      "tela" : "downloads"
+    },
+    {
+      "arquivo" : "\/tmp\/downly-5d\/real2\/dest\/\"Caminandes 2 - Gran Dillama\" - Blender Animated Short (2).mp4",
+      "avfoundation" : {
+        "codec" : "avc1",
+        "duracao" : 146.0520634920635,
+        "faixasDeAudio" : 1,
+        "faixasDeVideo" : 1,
+        "playable" : true,
+        "tamanho" : [
+          1920,
+          1080
+        ]
+      },
+      "parciaisAoAbrir" : [
+        "estado.json",
+        "midia.f137.mp4.part",
+        "info.json"
+      ],
+      "passo" : "concluído depois de reabrir",
+      "processosFilhos" : 0,
+      "segundos" : 6.0999999999999996
+    }
+  ],
+  "terminou" : true
+}

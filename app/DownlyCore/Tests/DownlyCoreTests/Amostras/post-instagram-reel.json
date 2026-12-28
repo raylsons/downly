@@ -1,0 +1,71 @@
+{
+ "_type": "video",
+ "id": "Cop84x6u7CP",
+ "title": "Video by enbiggen",
+ "description": "Indiana Jones - Follow for more.",
+ "uploader": "Enbiggen",
+ "channel": "enbiggen",
+ "upload_date": "20230214",
+ "thumbnail": "https://exemplo.com/miniatura.jpg",
+ "extractor_key": "Instagram",
+ "webpage_url": "https://www.instagram.com/reels/Cop84x6u7CP/",
+ "formats": [
+  {
+   "format_id": "dash-724623455865596a",
+   "ext": "m4a",
+   "protocol": "https",
+   "vcodec": "none",
+   "acodec": "mp4a.40.5",
+   "width": null,
+   "height": null,
+   "tbr": 93.533,
+   "filesize": null,
+   "filesize_approx": null
+  },
+  {
+   "format_id": "1",
+   "ext": "mp4",
+   "protocol": "https",
+   "tbr": null,
+   "filesize_approx": null
+  },
+  {
+   "format_id": "2",
+   "ext": "mp4",
+   "protocol": "https",
+   "tbr": null,
+   "filesize_approx": null
+  },
+  {
+   "format_id": "3",
+   "ext": "mp4",
+   "protocol": "https",
+   "tbr": null,
+   "filesize_approx": null
+  },
+  {
+   "format_id": "dash-581503357187932v",
+   "ext": "mp4",
+   "protocol": "https",
+   "vcodec": "avc1.4D401E",
+   "acodec": "none",
+   "width": 480,
+   "height": 854,
+   "tbr": 455.564,
+   "filesize": null,
+   "filesize_approx": null
+  },
+  {
+   "format_id": "dash-632728168860047v",
+   "ext": "mp4",
+   "protocol": "https",
+   "vcodec": "avc1.64001E",
+   "acodec": "none",
+   "width": 720,
+   "height": 1280,
+   "tbr": 927.053,
+   "filesize": null,
+   "filesize_approx": null
+  }
+ ]
+}

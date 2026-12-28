@@ -1,0 +1,4918 @@
+{
+  "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Página 1",
+      "children": [
+        {
+          "type": "frame",
+          "id": "eNqBg",
+          "x": 0,
+          "y": -420,
+          "name": "Imagens de exemplo",
+          "fill": "#FFFFFF",
+          "cornerRadius": 16,
+          "gap": 16,
+          "padding": 24,
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "XZHye",
+              "name": "Fundo de tela",
+              "width": 320,
+              "height": 291,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "design/exemplos/fundo-de-tela.png",
+                "mode": "cover"
+              },
+              "cornerRadius": 8
+            },
+            {
+              "type": "rectangle",
+              "id": "aQwPJ",
+              "name": "Canastra",
+              "width": 320,
+              "height": 180,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "design/exemplos/canastra.png",
+                "mode": "cover"
+              },
+              "cornerRadius": 8
+            },
+            {
+              "type": "rectangle",
+              "id": "vURSq",
+              "name": "Pão",
+              "width": 320,
+              "height": 180,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "design/exemplos/pao.png",
+                "mode": "cover"
+              },
+              "cornerRadius": 8
+            },
+            {
+              "type": "rectangle",
+              "id": "Af0zp",
+              "name": "Maré Mansa",
+              "width": 180,
+              "height": 180,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "design/exemplos/mare-mansa.png",
+                "mode": "cover"
+              },
+              "cornerRadius": 8
+            },
+            {
+              "type": "rectangle",
+              "id": "DWVEN",
+              "name": "Quintal",
+              "width": 180,
+              "height": 180,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "design/exemplos/quintal.png",
+                "mode": "cover"
+              },
+              "cornerRadius": 8
+            },
+            {
+              "type": "rectangle",
+              "id": "XasEt",
+              "name": "Céu de Barro",
+              "width": 180,
+              "height": 180,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "design/exemplos/ceu-de-barro.png",
+                "mode": "cover"
+              },
+              "cornerRadius": 8
+            },
+            {
+              "type": "rectangle",
+              "id": "VWDbv",
+              "name": "Linha do Trem",
+              "width": 180,
+              "height": 180,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "design/exemplos/linha-do-trem.png",
+                "mode": "cover"
+              },
+              "cornerRadius": 8
+            },
+            {
+              "type": "rectangle",
+              "id": "QRrmi",
+              "name": "Café das Seis",
+              "width": 180,
+              "height": 180,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "design/exemplos/cafe-das-seis.png",
+                "mode": "cover"
+              },
+              "cornerRadius": 8
+            },
+            {
+              "type": "rectangle",
+              "id": "FGNkw",
+              "name": "Vento Sul",
+              "width": 180,
+              "height": 180,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "design/exemplos/vento-sul.png",
+                "mode": "cover"
+              },
+              "cornerRadius": 8
+            },
+            {
+              "type": "rectangle",
+              "id": "EQCE5",
+              "name": "Entrevista",
+              "width": 180,
+              "height": 180,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "design/exemplos/entrevista.png",
+                "mode": "cover"
+              },
+              "cornerRadius": 8
+            },
+            {
+              "type": "rectangle",
+              "id": "eI56E",
+              "name": "Bastidores",
+              "width": 180,
+              "height": 180,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "design/exemplos/bastidores.png",
+                "mode": "cover"
+              },
+              "cornerRadius": 8
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "E9G1F",
+          "x": 0,
+          "y": -1010,
+          "name": "Componentes",
+          "width": 1240,
+          "fill": "$janela",
+          "cornerRadius": 16,
+          "layout": "vertical",
+          "gap": 28,
+          "padding": 32,
+          "children": [
+            {
+              "type": "frame",
+              "id": "v6V5iq",
+              "name": "Controles",
+              "gap": 28,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "gE2g7",
+                  "name": "Botão principal",
+                  "height": 40,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 270,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "$destaque",
+                        "position": 0
+                      },
+                      {
+                        "color": "$destaque2",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "cornerRadius": 10,
+                  "reusable": true,
+                  "gap": 8,
+                  "padding": [
+                    0,
+                    18
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "wq6Dd",
+                      "name": "Ícone do botão",
+                      "width": 16,
+                      "height": 16,
+                      "library": "lucide",
+                      "icon": "arrow-down-to-line",
+                      "fill": "$sobreDestaque"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ZwHyh",
+                      "name": "Texto do botão",
+                      "fill": "$sobreDestaque",
+                      "fontFamily": "$fonte",
+                      "fontSize": 14,
+                      "fontWeight": "700",
+                      "content": "Baixar vídeo"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "HDzob",
+                  "name": "Botão secundário",
+                  "height": 32,
+                  "fill": "$campo",
+                  "cornerRadius": 8,
+                  "reusable": true,
+                  "gap": 7,
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "M6Mnl",
+                      "name": "Ícone secundário",
+                      "width": 15,
+                      "height": 15,
+                      "library": "lucide",
+                      "icon": "folder",
+                      "fill": "$tinta"
+                    },
+                    {
+                      "type": "text",
+                      "id": "yX7xb",
+                      "name": "Texto secundário",
+                      "fill": "$tinta",
+                      "fontFamily": "$fonte",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Mostrar no Finder"
+                    }
+                  ]
+                },
+                {
+                  "type": "variants",
+                  "id": "J2EJ2E",
+                  "name": "Caixa de seleção",
+                  "gap": 8,
+                  "reusable": {
+                    "marcada": [
+                      "sim",
+                      "nao"
+                    ]
+                  },
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "F1UQx",
+                      "name": "Marcada",
+                      "width": 18,
+                      "height": 18,
+                      "fill": "$destaque",
+                      "cornerRadius": 5,
+                      "reusable": {
+                        "marcada": "sim"
+                      },
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "aMMCB",
+                          "name": "Sinal",
+                          "width": 13,
+                          "height": 13,
+                          "library": "lucide",
+                          "icon": "check",
+                          "fill": "$sobreDestaque"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "PP0ft",
+                      "name": "Desmarcada",
+                      "width": 18,
+                      "height": 18,
+                      "stroke": "$tinta2",
+                      "strokeWidth": 1.5,
+                      "strokeAlignment": "inner",
+                      "fill": "$janela",
+                      "cornerRadius": 5,
+                      "reusable": {
+                        "marcada": "nao"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "variants",
+                  "id": "QAsQp",
+                  "name": "Vídeo ou Música",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "reusable": {
+                    "modo": [
+                      "video",
+                      "musica"
+                    ]
+                  },
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "tEfo0",
+                      "name": "video",
+                      "width": 520,
+                      "height": 36,
+                      "fill": "$campo",
+                      "cornerRadius": 10,
+                      "reusable": {
+                        "modo": "video"
+                      },
+                      "gap": 2,
+                      "padding": 3,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "E62A7E",
+                          "name": "Opção Vídeo",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "effect": {
+                            "type": "shadow",
+                            "shadowType": "outer",
+                            "color": "#00000024",
+                            "offset": {
+                              "x": 0,
+                              "y": 1
+                            },
+                            "blur": 3
+                          },
+                          "fill": "$segmento",
+                          "cornerRadius": 8,
+                          "gap": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "Mr210",
+                              "name": "Ícone Vídeo",
+                              "width": 15,
+                              "height": 15,
+                              "library": "lucide",
+                              "icon": "film",
+                              "fill": "$tinta"
+                            },
+                            {
+                              "type": "text",
+                              "id": "ergBw",
+                              "name": "Texto Vídeo",
+                              "fill": "$tinta",
+                              "fontFamily": "$fonte",
+                              "fontSize": 13,
+                              "fontWeight": "700",
+                              "content": "Vídeo"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "VZ7JZ",
+                          "name": "Opção Música",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "cornerRadius": 8,
+                          "gap": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "J4q9U",
+                              "name": "Ícone Música",
+                              "width": 15,
+                              "height": 15,
+                              "library": "lucide",
+                              "icon": "music",
+                              "fill": "$tinta2"
+                            },
+                            {
+                              "type": "text",
+                              "id": "EYyZV",
+                              "name": "Texto Música",
+                              "fill": "$tinta2",
+                              "fontFamily": "$fonte",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "content": "Música"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "h9WVn",
+                      "name": "musica",
+                      "width": 520,
+                      "height": 36,
+                      "fill": "$campo",
+                      "cornerRadius": 10,
+                      "reusable": {
+                        "modo": "musica"
+                      },
+                      "gap": 2,
+                      "padding": 3,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "d4rab",
+                          "name": "Opção Vídeo",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "cornerRadius": 8,
+                          "gap": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "u7PaE7",
+                              "name": "Ícone Vídeo",
+                              "width": 15,
+                              "height": 15,
+                              "library": "lucide",
+                              "icon": "film",
+                              "fill": "$tinta2"
+                            },
+                            {
+                              "type": "text",
+                              "id": "AZhiY",
+                              "name": "Texto Vídeo",
+                              "fill": "$tinta2",
+                              "fontFamily": "$fonte",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "content": "Vídeo"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "eTv5y",
+                          "name": "Opção Música",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "effect": {
+                            "type": "shadow",
+                            "shadowType": "outer",
+                            "color": "#00000024",
+                            "offset": {
+                              "x": 0,
+                              "y": 1
+                            },
+                            "blur": 3
+                          },
+                          "fill": "$segmento",
+                          "cornerRadius": 8,
+                          "gap": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "X5Z1t",
+                              "name": "Ícone Música",
+                              "width": 15,
+                              "height": 15,
+                              "library": "lucide",
+                              "icon": "music",
+                              "fill": "$tinta"
+                            },
+                            {
+                              "type": "text",
+                              "id": "N8HE98",
+                              "name": "Texto Música",
+                              "fill": "$tinta",
+                              "fontFamily": "$fonte",
+                              "fontSize": 13,
+                              "fontWeight": "700",
+                              "content": "Música"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "MmsLr",
+              "name": "Barra da janela",
+              "width": 560,
+              "height": 52,
+              "stroke": "$linha",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "strokeAlignment": "inner",
+              "fill": "$barra",
+              "reusable": true,
+              "gap": 14,
+              "padding": [
+                0,
+                14
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "tnlWP",
+                  "name": "Semáforo",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "VeL9s",
+                      "name": "Fechar",
+                      "width": 12,
+                      "height": 12,
+                      "stroke": "#0000001F",
+                      "strokeWidth": 0.5,
+                      "strokeAlignment": "inner",
+                      "fill": "#FF5F57"
+                    },
+                    {
+                      "type": "ellipse",
+                      "id": "zxd0u",
+                      "name": "Minimizar",
+                      "width": 12,
+                      "height": 12,
+                      "stroke": "#0000001F",
+                      "strokeWidth": 0.5,
+                      "strokeAlignment": "inner",
+                      "fill": "#FEBC2E"
+                    },
+                    {
+                      "type": "ellipse",
+                      "id": "wimuO",
+                      "name": "Zoom",
+                      "width": 12,
+                      "height": 12,
+                      "stroke": "#0000001F",
+                      "strokeWidth": 0.5,
+                      "strokeAlignment": "inner",
+                      "fill": "#28C840"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "sb99K",
+                  "name": "Campo de link",
+                  "width": "fill_container",
+                  "height": 32,
+                  "fill": "$campo",
+                  "cornerRadius": 9,
+                  "gap": 8,
+                  "padding": [
+                    0,
+                    10
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "yNY8T",
+                      "name": "Ícone de link",
+                      "width": 14,
+                      "height": 14,
+                      "library": "lucide",
+                      "icon": "link",
+                      "fill": "$tinta2"
+                    },
+                    {
+                      "type": "text",
+                      "id": "SRIYk",
+                      "name": "Link",
+                      "width": "fill_container",
+                      "fill": "$tinta2",
+                      "fontFamily": "$fonte",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "content": "Cole um link do YouTube",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "icon",
+                      "id": "rwkYS",
+                      "name": "Limpar",
+                      "width": 14,
+                      "height": 14,
+                      "library": "lucide",
+                      "icon": "x",
+                      "fill": "$tinta2"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon",
+                  "id": "Bi9Fj",
+                  "name": "Ajustes",
+                  "width": 17,
+                  "height": 17,
+                  "library": "lucide",
+                  "icon": "settings",
+                  "fill": "$tinta2"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "H66Fol",
+              "name": "Qualidade e lista",
+              "gap": 28,
+              "children": [
+                {
+                  "type": "variants",
+                  "id": "Y5uRX",
+                  "name": "Opção de qualidade",
+                  "gap": 12,
+                  "reusable": {
+                    "selecionada": [
+                      "nao",
+                      "sim"
+                    ]
+                  },
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "P3uLa3",
+                      "name": "Normal",
+                      "width": 166,
+                      "height": 62,
+                      "stroke": "$linha",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$janela",
+                      "cornerRadius": 10,
+                      "reusable": {
+                        "selecionada": "nao"
+                      },
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        0,
+                        14
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "aOMqN",
+                          "name": "Linha de cima",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "d4xn5e",
+                              "name": "Formato",
+                              "fill": "$tinta",
+                              "fontFamily": "$fonte",
+                              "fontSize": 15,
+                              "fontWeight": "700",
+                              "content": "1080p"
+                            },
+                            {
+                              "type": "text",
+                              "id": "VrIWb",
+                              "name": "Tamanho",
+                              "fill": "$tinta2",
+                              "fontFamily": "$fonte",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "content": "379 MB"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "Sd4Jy",
+                          "name": "Detalhe",
+                          "fill": "$tinta2",
+                          "fontFamily": "$fonte",
+                          "fontSize": 12,
+                          "fontWeight": "500",
+                          "content": "Full HD"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "JQLlg",
+                      "name": "Selecionada",
+                      "width": 166,
+                      "height": 62,
+                      "stroke": "$destaque",
+                      "strokeWidth": 1.5,
+                      "strokeAlignment": "inner",
+                      "fill": "$destaqueSuave",
+                      "cornerRadius": 10,
+                      "reusable": {
+                        "selecionada": "sim"
+                      },
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        0,
+                        14
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "gqVcy",
+                          "name": "Linha de cima",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "gDUZy",
+                              "name": "Formato",
+                              "fill": "$tinta",
+                              "fontFamily": "$fonte",
+                              "fontSize": 15,
+                              "fontWeight": "700",
+                              "content": "1080p"
+                            },
+                            {
+                              "type": "text",
+                              "id": "s7pRj",
+                              "name": "Tamanho",
+                              "fill": "$tinta",
+                              "fontFamily": "$fonte",
+                              "fontSize": 13,
+                              "fontWeight": "700",
+                              "content": "379 MB"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "wavEy",
+                          "name": "Detalhe",
+                          "fill": "$tinta2",
+                          "fontFamily": "$fonte",
+                          "fontSize": 12,
+                          "fontWeight": "500",
+                          "content": "Full HD"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "t1tch",
+                  "name": "Linha de mídia",
+                  "width": 520,
+                  "height": 52,
+                  "cornerRadius": 8,
+                  "reusable": true,
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "FljUQ",
+                      "type": "ref",
+                      "ref": "J2EJ2E",
+                      "name": "Seleção",
+                      "variant": {
+                        "marcada": "sim"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "bkTPR",
+                      "name": "Capa",
+                      "width": 40,
+                      "height": 40,
+                      "fill": "$campo",
+                      "cornerRadius": 6,
+                      "layout": "none",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "iZe8o",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Falta baixar",
+                          "enabled": false,
+                          "width": 40,
+                          "height": 40,
+                          "fill": [
+                            {
+                              "type": "color",
+                              "color": "#808080",
+                              "enabled": true,
+                              "blendMode": "saturation"
+                            },
+                            "$veu"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FajnF",
+                      "name": "Textos",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "KLDIv",
+                          "name": "Título",
+                          "fill": "$tinta",
+                          "fontFamily": "$fonte",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "Maré Mansa"
+                        },
+                        {
+                          "type": "text",
+                          "id": "IvIeY",
+                          "name": "Artista",
+                          "fill": "$tinta2",
+                          "fontFamily": "$fonte",
+                          "fontSize": 12,
+                          "fontWeight": "500",
+                          "content": "Lia Moreno"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "P0E4Oy",
+                      "name": "Duração",
+                      "width": 44,
+                      "fill": "$tinta2",
+                      "fontFamily": "$fonte",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "textAlign": "right",
+                      "content": "4:12",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "s4llQ",
+                      "name": "Tamanho",
+                      "width": 60,
+                      "fill": "$tinta2",
+                      "fontFamily": "$fonte",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "textAlign": "right",
+                      "content": "4,0 MB",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "AC9jl",
+          "x": 0,
+          "y": 0,
+          "name": "1 Colar link",
+          "theme": {
+            "modo": "claro"
+          },
+          "width": 880,
+          "height": 840,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "design/exemplos/fundo-de-tela.png",
+            "mode": "cover"
+          },
+          "justifyContent": "center",
+          "alignItems": "center",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "JiH6c",
+              "name": "Janela",
+              "width": 560,
+              "effect": [
+                {
+                  "type": "shadow",
+                  "shadowType": "outer",
+                  "color": "#0A1F1B4D",
+                  "offset": {
+                    "x": 0,
+                    "y": 24
+                  },
+                  "blur": 60
+                },
+                {
+                  "type": "shadow",
+                  "shadowType": "outer",
+                  "color": "#0A1F1B26",
+                  "offset": {
+                    "x": 0,
+                    "y": 2
+                  },
+                  "blur": 8
+                }
+              ],
+              "stroke": "$borda",
+              "strokeWidth": 1,
+              "strokeAlignment": "outer",
+              "fill": "$janela",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "clip": true,
+              "children": [
+                {
+                  "id": "cxrUp",
+                  "type": "ref",
+                  "ref": "MmsLr",
+                  "name": "Barra",
+                  "justifyContent": "space_between",
+                  "descendants": {
+                    "sb99K": {
+                      "type": "frame",
+                      "id": "Jk32n",
+                      "name": "Título da janela",
+                      "width": "fill_container",
+                      "padding": [
+                        0,
+                        35,
+                        0,
+                        0
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "Y1aIle",
+                          "name": "Letreiro Downly",
+                          "width": 64,
+                          "height": 18,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "marca/letreiro-escuro.png",
+                            "mode": "contain"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "IrCAv",
+                  "name": "Conteúdo",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "padding": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "qrBKs",
+                      "name": "Área para soltar o link",
+                      "width": 520,
+                      "height": 292,
+                      "stroke": "#C9C9D8",
+                      "strokeWidth": 1.25,
+                      "strokeAlignment": "inner",
+                      "strokeDash": [
+                        6,
+                        5
+                      ],
+                      "fill": "$barra",
+                      "cornerRadius": 12,
+                      "layout": "vertical",
+                      "gap": 16,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "FfSDM",
+                          "name": "Símbolo Downly",
+                          "width": 67,
+                          "height": 88,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "marca/simbolo.png",
+                            "mode": "contain"
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "c8LMG",
+                          "name": "Chamada",
+                          "fill": "$tinta",
+                          "fontFamily": "$fonte",
+                          "fontSize": 22,
+                          "fontWeight": "700",
+                          "content": "Cole um link do YouTube"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "uqq3o",
+                          "name": "Campo principal",
+                          "width": 400,
+                          "height": 44,
+                          "stroke": "$destaque",
+                          "strokeWidth": 2,
+                          "strokeAlignment": "inner",
+                          "fill": "$janela",
+                          "cornerRadius": 11,
+                          "gap": 10,
+                          "padding": [
+                            0,
+                            5,
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "V0fCr",
+                              "name": "Ícone de link",
+                              "width": 16,
+                              "height": 16,
+                              "library": "lucide",
+                              "icon": "link",
+                              "fill": "$tinta2"
+                            },
+                            {
+                              "type": "text",
+                              "id": "sNArx",
+                              "name": "Exemplo",
+                              "width": "fill_container",
+                              "fill": "$tinta2",
+                              "fontFamily": "$fonte",
+                              "fontSize": 14,
+                              "fontWeight": "500",
+                              "content": "youtube.com/watch?v=…",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "id": "V3tPI",
+                              "type": "ref",
+                              "ref": "gE2g7",
+                              "name": "Colar",
+                              "height": 34,
+                              "padding": [
+                                0,
+                                14
+                              ],
+                              "cornerRadius": 8,
+                              "descendants": {
+                                "wq6Dd": {
+                                  "icon": "clipboard-paste"
+                                },
+                                "ZwHyh": {
+                                  "content": "Colar",
+                                  "fontSize": 13
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "sbwMr",
+                          "name": "Ajuda",
+                          "fill": "$tinta2",
+                          "fontFamily": "$fonte",
+                          "fontSize": 13,
+                          "fontWeight": "500",
+                          "content": "Vídeo, música ou playlist. Você também pode arrastar o link até aqui."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "QoO6u",
+          "x": 960,
+          "y": 0,
+          "name": "2 Baixar vídeo",
+          "theme": {
+            "modo": "claro"
+          },
+          "width": 880,
+          "height": 840,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "design/exemplos/fundo-de-tela.png",
+            "mode": "cover"
+          },
+          "justifyContent": "center",
+          "alignItems": "center",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "xftNr",
+              "name": "Janela",
+              "width": 560,
+              "effect": [
+                {
+                  "type": "shadow",
+                  "shadowType": "outer",
+                  "color": "#0A1F1B4D",
+                  "offset": {
+                    "x": 0,
+                    "y": 24
+                  },
+                  "blur": 60
+                },
+                {
+                  "type": "shadow",
+                  "shadowType": "outer",
+                  "color": "#0A1F1B26",
+                  "offset": {
+                    "x": 0,
+                    "y": 2
+                  },
+                  "blur": 8
+                }
+              ],
+              "stroke": "$borda",
+              "strokeWidth": 1,
+              "strokeAlignment": "outer",
+              "fill": "$janela",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "clip": true,
+              "children": [
+                {
+                  "id": "grDDY",
+                  "type": "ref",
+                  "ref": "MmsLr",
+                  "name": "Barra",
+                  "descendants": {
+                    "SRIYk": {
+                      "content": "youtube.com/watch?v=cN4sTra7Bk0",
+                      "fill": "$tinta"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "WzLvQ",
+                  "name": "Conteúdo",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "padding": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "yuJ80",
+                      "name": "Prévia",
+                      "width": 520,
+                      "height": 292,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "design/exemplos/canastra.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 12,
+                      "layout": "none",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Z1WWGA",
+                          "x": 462,
+                          "y": 258,
+                          "name": "Duração",
+                          "width": 48,
+                          "height": 24,
+                          "fill": "#000000B8",
+                          "cornerRadius": 6,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "QCamb",
+                              "name": "Tempo",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$fonte",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "content": "12:38"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rIkqK",
+                      "name": "Sobre o vídeo",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 5,
+                      "padding": [
+                        16,
+                        0,
+                        20,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "BfMPj",
+                          "name": "Título",
+                          "width": "fill_container",
+                          "fill": "$tinta",
+                          "fontFamily": "$fonte",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "Serra da Canastra de bicicleta: 3 dias no chapadão",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "j9U0IS",
+                          "name": "Canal e duração",
+                          "width": "fill_container",
+                          "fill": "$tinta2",
+                          "fontFamily": "$fonte",
+                          "fontSize": 13,
+                          "fontWeight": "500",
+                          "content": "Pedal Aberto · publicado em 4 de dezembro",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "Rg2l4",
+                      "type": "ref",
+                      "ref": "QAsQp",
+                      "name": "Tipo",
+                      "width": "fill_container",
+                      "variant": {
+                        "modo": "video"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "oqu9w",
+                      "name": "Qualidades",
+                      "width": "fill_container",
+                      "gap": 11,
+                      "padding": [
+                        12,
+                        0,
+                        20,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "id": "OcRs2",
+                          "type": "ref",
+                          "ref": "Y5uRX",
+                          "name": "Qualidade 4K",
+                          "variant": {
+                            "selecionada": "nao"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "d4xn5e": {
+                              "content": "4K"
+                            },
+                            "VrIWb": {
+                              "content": "1,7 GB"
+                            },
+                            "Sd4Jy": {
+                              "content": "Para telas grandes"
+                            }
+                          }
+                        },
+                        {
+                          "id": "Z9zmmt",
+                          "type": "ref",
+                          "ref": "Y5uRX",
+                          "name": "Qualidade 1080p",
+                          "variant": {
+                            "selecionada": "sim"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "gDUZy": {
+                              "content": "1080p"
+                            },
+                            "s7pRj": {
+                              "content": "379 MB"
+                            },
+                            "wavEy": {
+                              "content": "Full HD"
+                            }
+                          }
+                        },
+                        {
+                          "id": "vzOM1",
+                          "type": "ref",
+                          "ref": "Y5uRX",
+                          "name": "Qualidade 720p",
+                          "variant": {
+                            "selecionada": "nao"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "d4xn5e": {
+                              "content": "720p"
+                            },
+                            "VrIWb": {
+                              "content": "190 MB"
+                            },
+                            "Sd4Jy": {
+                              "content": "Ocupa menos"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "REEkl",
+                      "name": "Rodapé",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "D8Nte",
+                          "name": "Destino",
+                          "gap": 7,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "t2171a",
+                              "name": "Ícone pasta",
+                              "width": 16,
+                              "height": 16,
+                              "library": "lucide",
+                              "icon": "folder",
+                              "fill": "$tinta2"
+                            },
+                            {
+                              "type": "text",
+                              "id": "dW0hs",
+                              "name": "Texto destino",
+                              "fill": "$tinta2",
+                              "fontFamily": "$fonte",
+                              "fontSize": 13,
+                              "fontWeight": "500",
+                              "content": "Salvar em"
+                            },
+                            {
+                              "type": "text",
+                              "id": "AxQIV",
+                              "name": "Pasta",
+                              "fill": "$tinta",
+                              "fontFamily": "$fonte",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "content": "Filmes"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "t2fChZ",
+                              "name": "Trocar pasta",
+                              "width": 14,
+                              "height": 14,
+                              "library": "lucide",
+                              "icon": "chevron-down",
+                              "fill": "$tinta2"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "ULU2y",
+                          "type": "ref",
+                          "ref": "gE2g7",
+                          "name": "Baixar",
+                          "descendants": {
+                            "ZwHyh": {
+                              "content": "Baixar vídeo"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "OkAO5",
+          "x": 1920,
+          "y": 0,
+          "name": "3 Baixar música",
+          "theme": {
+            "modo": "claro"
+          },
+          "width": 880,
+          "height": 840,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "design/exemplos/fundo-de-tela.png",
+            "mode": "cover"
+          },
+          "justifyContent": "center",
+          "alignItems": "center",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "aUUfB",
+              "name": "Janela",
+              "width": 560,
+              "effect": [
+                {
+                  "type": "shadow",
+                  "shadowType": "outer",
+                  "color": "#0A1F1B4D",
+                  "offset": {
+                    "x": 0,
+                    "y": 24
+                  },
+                  "blur": 60
+                },
+                {
+                  "type": "shadow",
+                  "shadowType": "outer",
+                  "color": "#0A1F1B26",
+                  "offset": {
+                    "x": 0,
+                    "y": 2
+                  },
+                  "blur": 8
+                }
+              ],
+              "stroke": "$borda",
+              "strokeWidth": 1,
+              "strokeAlignment": "outer",
+              "fill": "$janela",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "clip": true,
+              "children": [
+                {
+                  "id": "c5qMtH",
+                  "type": "ref",
+                  "ref": "MmsLr",
+                  "name": "Barra",
+                  "descendants": {
+                    "SRIYk": {
+                      "content": "youtube.com/watch?v=mR9vAranda2",
+                      "fill": "$tinta"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "KKRcT",
+                  "name": "Conteúdo",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "padding": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "s1Z0ZV",
+                      "name": "Prévia da música",
+                      "width": 520,
+                      "height": 292,
+                      "gap": 20,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Eqt0C",
+                          "name": "Capa quadrada",
+                          "width": 292,
+                          "height": 292,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "design/exemplos/mare-mansa.png",
+                            "mode": "cover"
+                          },
+                          "cornerRadius": 12
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jEgS9",
+                          "name": "Dados da música",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 14,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "pOn92",
+                              "name": "Grupo Título",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 6,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "LN6OD",
+                                  "name": "Rótulo Título",
+                                  "fill": "$tinta2",
+                                  "fontFamily": "$fonte",
+                                  "fontSize": 12,
+                                  "fontWeight": "600",
+                                  "content": "Título"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "EJ2P5",
+                                  "name": "Campo Título",
+                                  "width": "fill_container",
+                                  "height": 34,
+                                  "fill": "$campo",
+                                  "cornerRadius": 8,
+                                  "padding": [
+                                    0,
+                                    10
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "epJk6",
+                                      "name": "Valor Título",
+                                      "fill": "$tinta",
+                                      "fontFamily": "$fonte",
+                                      "fontSize": 14,
+                                      "fontWeight": "600",
+                                      "content": "Maré Mansa"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "e6PBW",
+                              "name": "Grupo Artista",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 6,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "yYMs3",
+                                  "name": "Rótulo Artista",
+                                  "fill": "$tinta2",
+                                  "fontFamily": "$fonte",
+                                  "fontSize": 12,
+                                  "fontWeight": "600",
+                                  "content": "Artista"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "jIh3F",
+                                  "name": "Campo Artista",
+                                  "width": "fill_container",
+                                  "height": 34,
+                                  "fill": "$campo",
+                                  "cornerRadius": 8,
+                                  "padding": [
+                                    0,
+                                    10
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "f8BTFf",
+                                      "name": "Valor Artista",
+                                      "fill": "$tinta",
+                                      "fontFamily": "$fonte",
+                                      "fontSize": 14,
+                                      "fontWeight": "600",
+                                      "content": "Lia Moreno"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "kc3q3",
+                              "name": "Grupo Álbum",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 6,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "iMRZl",
+                                  "name": "Rótulo Álbum",
+                                  "fill": "$tinta2",
+                                  "fontFamily": "$fonte",
+                                  "fontSize": 12,
+                                  "fontWeight": "600",
+                                  "content": "Álbum"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "EZYZt",
+                                  "name": "Campo Álbum",
+                                  "width": "fill_container",
+                                  "height": 34,
+                                  "fill": "$campo",
+                                  "cornerRadius": 8,
+                                  "padding": [
+                                    0,
+                                    10
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "NdDK2",
+                                      "name": "Valor Álbum",
+                                      "fill": "$tinta",
+                                      "fontFamily": "$fonte",
+                                      "fontSize": 14,
+                                      "fontWeight": "600",
+                                      "content": "Varanda Sessions"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "E8jZh",
+                              "name": "Nota",
+                              "width": "fill_container",
+                              "fill": "$tinta2",
+                              "fontFamily": "$fonte",
+                              "fontSize": 12,
+                              "fontWeight": "500",
+                              "content": "Aparecem assim no app Música.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "u7LSp",
+                      "name": "Sobre o vídeo",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 5,
+                      "padding": [
+                        16,
+                        0,
+                        20,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "LrzDH",
+                          "name": "Título",
+                          "width": "fill_container",
+                          "fill": "$tinta",
+                          "fontFamily": "$fonte",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "Lia Moreno – Maré Mansa (ao vivo na varanda)",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Eeose",
+                          "name": "Canal e duração",
+                          "width": "fill_container",
+                          "fill": "$tinta2",
+                          "fontFamily": "$fonte",
+                          "fontSize": 13,
+                          "fontWeight": "500",
+                          "content": "Estúdio Varanda · 4:12",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "MgXnp",
+                      "type": "ref",
+                      "ref": "QAsQp",
+                      "name": "Tipo",
+                      "width": "fill_container",
+                      "variant": {
+                        "modo": "musica"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "bkNFg",
+                      "name": "Qualidades",
+                      "width": "fill_container",
+                      "gap": 11,
+                      "padding": [
+                        12,
+                        0,
+                        20,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "id": "yPV2b",
+                          "type": "ref",
+                          "ref": "Y5uRX",
+                          "name": "Qualidade M4A",
+                          "variant": {
+                            "selecionada": "sim"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "gDUZy": {
+                              "content": "M4A"
+                            },
+                            "s7pRj": {
+                              "content": "4,0 MB"
+                            },
+                            "wavEy": {
+                              "content": "Som original"
+                            }
+                          }
+                        },
+                        {
+                          "id": "h6J5MN",
+                          "type": "ref",
+                          "ref": "Y5uRX",
+                          "name": "Qualidade MP3",
+                          "variant": {
+                            "selecionada": "nao"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "d4xn5e": {
+                              "content": "MP3"
+                            },
+                            "VrIWb": {
+                              "content": "8,1 MB"
+                            },
+                            "Sd4Jy": {
+                              "content": "Toca em tudo"
+                            }
+                          }
+                        },
+                        {
+                          "id": "x3Snj",
+                          "type": "ref",
+                          "ref": "Y5uRX",
+                          "name": "Qualidade WAV",
+                          "variant": {
+                            "selecionada": "nao"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "d4xn5e": {
+                              "content": "WAV"
+                            },
+                            "VrIWb": {
+                              "content": "44,5 MB"
+                            },
+                            "Sd4Jy": {
+                              "content": "Para edição"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "WoD7S",
+                      "name": "Rodapé",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "TIMRH",
+                          "name": "Destino",
+                          "gap": 7,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "rejAg",
+                              "name": "Ícone pasta",
+                              "width": 16,
+                              "height": 16,
+                              "library": "lucide",
+                              "icon": "folder",
+                              "fill": "$tinta2"
+                            },
+                            {
+                              "type": "text",
+                              "id": "XVwWI",
+                              "name": "Texto destino",
+                              "fill": "$tinta2",
+                              "fontFamily": "$fonte",
+                              "fontSize": 13,
+                              "fontWeight": "500",
+                              "content": "Salvar em"
+                            },
+                            {
+                              "type": "text",
+                              "id": "uTex4",
+                              "name": "Pasta",
+                              "fill": "$tinta",
+                              "fontFamily": "$fonte",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "content": "Músicas"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "e38Ev",
+                              "name": "Trocar pasta",
+                              "width": 14,
+                              "height": 14,
+                              "library": "lucide",
+                              "icon": "chevron-down",
+                              "fill": "$tinta2"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "h8k974",
+                          "type": "ref",
+                          "ref": "gE2g7",
+                          "name": "Baixar",
+                          "descendants": {
+                            "ZwHyh": {
+                              "content": "Baixar música"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "AopME",
+          "x": 0,
+          "y": 920,
+          "name": "4 Escolher da playlist",
+          "theme": {
+            "modo": "claro"
+          },
+          "width": 880,
+          "height": 840,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "design/exemplos/fundo-de-tela.png",
+            "mode": "cover"
+          },
+          "justifyContent": "center",
+          "alignItems": "center",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "TUFG1",
+              "name": "Janela",
+              "width": 560,
+              "effect": [
+                {
+                  "type": "shadow",
+                  "shadowType": "outer",
+                  "color": "#0A1F1B4D",
+                  "offset": {
+                    "x": 0,
+                    "y": 24
+                  },
+                  "blur": 60
+                },
+                {
+                  "type": "shadow",
+                  "shadowType": "outer",
+                  "color": "#0A1F1B26",
+                  "offset": {
+                    "x": 0,
+                    "y": 2
+                  },
+                  "blur": 8
+                }
+              ],
+              "stroke": "$borda",
+              "strokeWidth": 1,
+              "strokeAlignment": "outer",
+              "fill": "$janela",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "clip": true,
+              "children": [
+                {
+                  "id": "MOBzX",
+                  "type": "ref",
+                  "ref": "MmsLr",
+                  "name": "Barra",
+                  "descendants": {
+                    "SRIYk": {
+                      "content": "youtube.com/playlist?list=PLvaranda",
+                      "fill": "$tinta"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "tx1Rn",
+                  "name": "Conteúdo",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "padding": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "k3ytQ",
+                      "name": "Cabeçalho da playlist",
+                      "width": "fill_container",
+                      "padding": [
+                        0,
+                        0,
+                        16,
+                        0
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "G6jSvc",
+                          "name": "Sobre a playlist",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "dBEHY",
+                              "name": "Título",
+                              "fill": "$tinta",
+                              "fontFamily": "$fonte",
+                              "fontSize": 20,
+                              "fontWeight": "700",
+                              "content": "Varanda Sessions"
+                            },
+                            {
+                              "type": "text",
+                              "id": "eVHYB",
+                              "name": "Canal",
+                              "fill": "$tinta2",
+                              "fontFamily": "$fonte",
+                              "fontSize": 13,
+                              "fontWeight": "500",
+                              "content": "Estúdio Varanda · playlist com 8 vídeos"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "pMB2e",
+                      "type": "ref",
+                      "ref": "QAsQp",
+                      "name": "Tipo",
+                      "width": "fill_container",
+                      "variant": {
+                        "modo": "musica"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "VdtSg",
+                      "name": "Resumo da seleção",
+                      "width": "fill_container",
+                      "padding": [
+                        14,
+                        0,
+                        6,
+                        0
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "mF8wG",
+                          "name": "Contagem",
+                          "fill": "$tinta",
+                          "fontFamily": "$fonte",
+                          "fontSize": 13,
+                          "fontWeight": "700",
+                          "content": "6 de 8 selecionados"
+                        },
+                        {
+                          "type": "text",
+                          "id": "UXfgb",
+                          "name": "Selecionar tudo",
+                          "fill": "$tinta",
+                          "fontFamily": "$fonte",
+                          "fontSize": 13,
+                          "fontWeight": "700",
+                          "content": "Selecionar tudo"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "quqf6",
+                      "name": "Itens",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "padding": [
+                        0,
+                        0,
+                        16,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "id": "FPKFX",
+                          "type": "ref",
+                          "ref": "t1tch",
+                          "name": "Maré Mansa",
+                          "width": "fill_container",
+                          "descendants": {
+                            "FljUQ": {
+                              "variant": {
+                                "marcada": "sim"
+                              }
+                            },
+                            "bkTPR": {
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "design/exemplos/mare-mansa.png",
+                                "mode": "cover",
+                                "transform": [
+                                  1.6,
+                                  0,
+                                  0,
+                                  1.6,
+                                  -0.3,
+                                  -0.25
+                                ]
+                              }
+                            },
+                            "KLDIv": {
+                              "content": "Maré Mansa"
+                            },
+                            "IvIeY": {
+                              "content": "Lia Moreno"
+                            },
+                            "P0E4Oy": {
+                              "content": "4:12"
+                            },
+                            "s4llQ": {
+                              "content": "4,0 MB"
+                            }
+                          }
+                        },
+                        {
+                          "id": "CMiUk",
+                          "type": "ref",
+                          "ref": "t1tch",
+                          "name": "Quintal",
+                          "width": "fill_container",
+                          "descendants": {
+                            "FljUQ": {
+                              "variant": {
+                                "marcada": "sim"
+                              }
+                            },
+                            "bkTPR": {
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "design/exemplos/quintal.png",
+                                "mode": "cover",
+                                "transform": [
+                                  1.6,
+                                  0,
+                                  0,
+                                  1.6,
+                                  -0.3,
+                                  -0.25
+                                ]
+                              }
+                            },
+                            "KLDIv": {
+                              "content": "Quintal"
+                            },
+                            "IvIeY": {
+                              "content": "Trio Cajueiro"
+                            },
+                            "P0E4Oy": {
+                              "content": "3:38"
+                            },
+                            "s4llQ": {
+                              "content": "3,5 MB"
+                            }
+                          }
+                        },
+                        {
+                          "id": "vIp9m",
+                          "type": "ref",
+                          "ref": "t1tch",
+                          "name": "Céu de Barro",
+                          "width": "fill_container",
+                          "descendants": {
+                            "FljUQ": {
+                              "variant": {
+                                "marcada": "sim"
+                              }
+                            },
+                            "bkTPR": {
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "design/exemplos/ceu-de-barro.png",
+                                "mode": "cover",
+                                "transform": [
+                                  1.6,
+                                  0,
+                                  0,
+                                  1.6,
+                                  -0.3,
+                                  -0.25
+                                ]
+                              }
+                            },
+                            "KLDIv": {
+                              "content": "Céu de Barro"
+                            },
+                            "IvIeY": {
+                              "content": "Dito Amaral"
+                            },
+                            "P0E4Oy": {
+                              "content": "5:06"
+                            },
+                            "s4llQ": {
+                              "content": "4,9 MB"
+                            }
+                          }
+                        },
+                        {
+                          "id": "YfRV2",
+                          "type": "ref",
+                          "ref": "t1tch",
+                          "name": "Linha do Trem",
+                          "width": "fill_container",
+                          "descendants": {
+                            "FljUQ": {
+                              "variant": {
+                                "marcada": "sim"
+                              }
+                            },
+                            "bkTPR": {
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "design/exemplos/linha-do-trem.png",
+                                "mode": "cover",
+                                "transform": [
+                                  1.6,
+                                  0,
+                                  0,
+                                  1.6,
+                                  -0.3,
+                                  -0.25
+                                ]
+                              }
+                            },
+                            "KLDIv": {
+                              "content": "Linha do Trem"
+                            },
+                            "IvIeY": {
+                              "content": "Os Vizinhos do 12"
+                            },
+                            "P0E4Oy": {
+                              "content": "3:21"
+                            },
+                            "s4llQ": {
+                              "content": "3,2 MB"
+                            }
+                          }
+                        },
+                        {
+                          "id": "F1AuW",
+                          "type": "ref",
+                          "ref": "t1tch",
+                          "name": "Café das Seis",
+                          "width": "fill_container",
+                          "descendants": {
+                            "FljUQ": {
+                              "variant": {
+                                "marcada": "sim"
+                              }
+                            },
+                            "bkTPR": {
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "design/exemplos/cafe-das-seis.png",
+                                "mode": "cover",
+                                "transform": [
+                                  1.6,
+                                  0,
+                                  0,
+                                  1.6,
+                                  -0.3,
+                                  -0.25
+                                ]
+                              }
+                            },
+                            "KLDIv": {
+                              "content": "Café das Seis"
+                            },
+                            "IvIeY": {
+                              "content": "Bia Fontes"
+                            },
+                            "P0E4Oy": {
+                              "content": "2:54"
+                            },
+                            "s4llQ": {
+                              "content": "2,8 MB"
+                            }
+                          }
+                        },
+                        {
+                          "id": "w6EO1",
+                          "type": "ref",
+                          "ref": "t1tch",
+                          "name": "Vento Sul",
+                          "width": "fill_container",
+                          "descendants": {
+                            "FljUQ": {
+                              "variant": {
+                                "marcada": "sim"
+                              }
+                            },
+                            "bkTPR": {
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "design/exemplos/vento-sul.png",
+                                "mode": "cover",
+                                "transform": [
+                                  1.6,
+                                  0,
+                                  0,
+                                  1.6,
+                                  -0.3,
+                                  -0.25
+                                ]
+                              }
+                            },
+                            "KLDIv": {
+                              "content": "Vento Sul"
+                            },
+                            "IvIeY": {
+                              "content": "Duo Restinga"
+                            },
+                            "P0E4Oy": {
+                              "content": "4:47"
+                            },
+                            "s4llQ": {
+                              "content": "4,6 MB"
+                            }
+                          }
+                        },
+                        {
+                          "id": "KIcPs",
+                          "type": "ref",
+                          "ref": "t1tch",
+                          "name": "Como gravamos na varanda",
+                          "width": "fill_container",
+                          "descendants": {
+                            "FljUQ": {
+                              "variant": {
+                                "marcada": "nao"
+                              }
+                            },
+                            "bkTPR": {
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "design/exemplos/entrevista.png",
+                                "mode": "cover",
+                                "transform": [
+                                  1.6,
+                                  0,
+                                  0,
+                                  1.6,
+                                  -0.3,
+                                  -0.25
+                                ]
+                              }
+                            },
+                            "KLDIv": {
+                              "content": "Como gravamos na varanda",
+                              "fill": "$tinta2"
+                            },
+                            "IvIeY": {
+                              "content": "Entrevista"
+                            },
+                            "P0E4Oy": {
+                              "content": "18:20"
+                            },
+                            "s4llQ": {
+                              "content": "17,6 MB"
+                            }
+                          }
+                        },
+                        {
+                          "id": "pnTo1",
+                          "type": "ref",
+                          "ref": "t1tch",
+                          "name": "Bastidores da temporada",
+                          "width": "fill_container",
+                          "descendants": {
+                            "FljUQ": {
+                              "variant": {
+                                "marcada": "nao"
+                              }
+                            },
+                            "bkTPR": {
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "design/exemplos/bastidores.png",
+                                "mode": "cover",
+                                "transform": [
+                                  1.6,
+                                  0,
+                                  0,
+                                  1.6,
+                                  -0.3,
+                                  -0.25
+                                ]
+                              }
+                            },
+                            "KLDIv": {
+                              "content": "Bastidores da temporada",
+                              "fill": "$tinta2"
+                            },
+                            "IvIeY": {
+                              "content": "Estúdio Varanda"
+                            },
+                            "P0E4Oy": {
+                              "content": "9:05"
+                            },
+                            "s4llQ": {
+                              "content": "8,7 MB"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "blZpg",
+                      "name": "Rodapé",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "wbzOb",
+                          "name": "Destino",
+                          "gap": 7,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "r91QKf",
+                              "name": "Ícone pasta",
+                              "width": 16,
+                              "height": 16,
+                              "library": "lucide",
+                              "icon": "folder",
+                              "fill": "$tinta2"
+                            },
+                            {
+                              "type": "text",
+                              "id": "s28yKS",
+                              "name": "Texto destino",
+                              "fill": "$tinta2",
+                              "fontFamily": "$fonte",
+                              "fontSize": 13,
+                              "fontWeight": "500",
+                              "content": "Salvar em"
+                            },
+                            {
+                              "type": "text",
+                              "id": "s8Qkws",
+                              "name": "Pasta",
+                              "fill": "$tinta",
+                              "fontFamily": "$fonte",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "content": "Músicas"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "VtKNZ",
+                              "name": "Trocar pasta",
+                              "width": 14,
+                              "height": 14,
+                              "library": "lucide",
+                              "icon": "chevron-down",
+                              "fill": "$tinta2"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "siRwd",
+                          "type": "ref",
+                          "ref": "gE2g7",
+                          "name": "Baixar",
+                          "descendants": {
+                            "ZwHyh": {
+                              "content": "Baixar 6 músicas · 23 MB"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "wplsA",
+          "x": 960,
+          "y": 920,
+          "name": "5 Baixando",
+          "theme": {
+            "modo": "claro"
+          },
+          "width": 880,
+          "height": 840,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "design/exemplos/fundo-de-tela.png",
+            "mode": "cover"
+          },
+          "justifyContent": "center",
+          "alignItems": "center",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "UKC8Z",
+              "name": "Janela",
+              "width": 560,
+              "effect": [
+                {
+                  "type": "shadow",
+                  "shadowType": "outer",
+                  "color": "#0A1F1B4D",
+                  "offset": {
+                    "x": 0,
+                    "y": 24
+                  },
+                  "blur": 60
+                },
+                {
+                  "type": "shadow",
+                  "shadowType": "outer",
+                  "color": "#0A1F1B26",
+                  "offset": {
+                    "x": 0,
+                    "y": 2
+                  },
+                  "blur": 8
+                }
+              ],
+              "stroke": "$borda",
+              "strokeWidth": 1,
+              "strokeAlignment": "outer",
+              "fill": "$janela",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "clip": true,
+              "children": [
+                {
+                  "id": "t5U2kX",
+                  "type": "ref",
+                  "ref": "MmsLr",
+                  "name": "Barra",
+                  "descendants": {
+                    "SRIYk": {
+                      "content": "Cole outro link do YouTube"
+                    },
+                    "rwkYS": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "q8SThE",
+                  "name": "Conteúdo",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "padding": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "LBT4t",
+                      "name": "Vídeo baixando",
+                      "width": 520,
+                      "height": 292,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "design/exemplos/canastra.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 12,
+                      "layout": "none",
+                      "clip": true
+                    },
+                    {
+                      "type": "frame",
+                      "id": "nHtUu",
+                      "name": "Progresso do vídeo",
+                      "width": "fill_container",
+                      "padding": [
+                        16,
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Nm4kW",
+                          "name": "Barra de progresso",
+                          "width": 520,
+                          "height": 8,
+                          "fill": "$campo",
+                          "cornerRadius": 4,
+                          "clip": true,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "i4sNm",
+                              "name": "Baixado",
+                              "width": 333,
+                              "height": 8,
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "rotation": 270,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "$destaque",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "$destaque2",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "cornerRadius": 4
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "nU4zP",
+                      "name": "Andamento",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "padding": [
+                        12,
+                        0,
+                        18,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "BBi8S",
+                          "name": "Porcentagem",
+                          "fill": "$tinta",
+                          "fontFamily": "$fonte",
+                          "fontSize": 32,
+                          "fontWeight": "700",
+                          "letterSpacing": -0.8,
+                          "content": "64%"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "nceqN",
+                          "name": "Detalhes",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "z0GSWU",
+                              "name": "Título",
+                              "fill": "$tinta",
+                              "fontFamily": "$fonte",
+                              "fontSize": 15,
+                              "fontWeight": "700",
+                              "content": "Serra da Canastra de bicicleta"
+                            },
+                            {
+                              "type": "text",
+                              "id": "XD25x",
+                              "name": "Tempo restante",
+                              "fill": "$tinta2",
+                              "fontFamily": "$fonte",
+                              "fontSize": 13,
+                              "fontWeight": "500",
+                              "content": "243 de 379 MB · faltam 16 segundos"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "QWh1C",
+                          "name": "Pausar",
+                          "width": 34,
+                          "height": 34,
+                          "fill": "$campo",
+                          "cornerRadius": 17,
+                          "gap": 4,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "gAsKB",
+                              "name": "Barra de pausa 1",
+                              "width": 3.5,
+                              "height": 12,
+                              "fill": "$tinta",
+                              "cornerRadius": 1
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "bR9DP",
+                              "name": "Barra de pausa 2",
+                              "width": 3.5,
+                              "height": 12,
+                              "fill": "$tinta",
+                              "cornerRadius": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "K6qhIk",
+                          "name": "Cancelar",
+                          "width": 34,
+                          "height": 34,
+                          "fill": "$campo",
+                          "cornerRadius": 17,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "AbHyK",
+                              "name": "Ícone Cancelar",
+                              "width": 16,
+                              "height": 16,
+                              "library": "lucide",
+                              "icon": "x",
+                              "fill": "$tinta"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Bp9nJ",
+                      "name": "Cabeçalho da fila",
+                      "width": "fill_container",
+                      "stroke": "$linha",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "strokeAlignment": "inner",
+                      "padding": [
+                        16,
+                        0,
+                        6,
+                        0
+                      ],
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "gKrTp",
+                          "name": "Playlist",
+                          "fill": "$tinta",
+                          "fontFamily": "$fonte",
+                          "fontSize": 13,
+                          "fontWeight": "700",
+                          "content": "Varanda Sessions"
+                        },
+                        {
+                          "type": "text",
+                          "id": "u7lha0",
+                          "name": "Posição",
+                          "fill": "$tinta2",
+                          "fontFamily": "$fonte",
+                          "fontSize": 13,
+                          "fontWeight": "500",
+                          "content": "1 de 6 músicas prontas"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "a5wM4E",
+                      "name": "Fila",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "id": "qWdHh",
+                          "type": "ref",
+                          "ref": "t1tch",
+                          "name": "Maré Mansa",
+                          "width": "fill_container",
+                          "descendants": {
+                            "FljUQ": {
+                              "enabled": false
+                            },
+                            "bkTPR": {
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "design/exemplos/mare-mansa.png",
+                                "mode": "cover",
+                                "transform": [
+                                  1.6,
+                                  0,
+                                  0,
+                                  1.6,
+                                  -0.3,
+                                  -0.25
+                                ]
+                              }
+                            },
+                            "KLDIv": {
+                              "content": "Maré Mansa"
+                            },
+                            "IvIeY": {
+                              "content": "Lia Moreno"
+                            },
+                            "P0E4Oy": {
+                              "enabled": false
+                            },
+                            "s4llQ": {
+                              "content": "Pronta",
+                              "fill": "$pronto",
+                              "fontWeight": "700"
+                            }
+                          }
+                        },
+                        {
+                          "id": "IsBRB",
+                          "type": "ref",
+                          "ref": "t1tch",
+                          "name": "Quintal",
+                          "width": "fill_container",
+                          "descendants": {
+                            "FljUQ": {
+                              "enabled": false
+                            },
+                            "bkTPR": {
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "design/exemplos/quintal.png",
+                                "mode": "cover",
+                                "transform": [
+                                  1.6,
+                                  0,
+                                  0,
+                                  1.6,
+                                  -0.3,
+                                  -0.25
+                                ]
+                              }
+                            },
+                            "iZe8o": {
+                              "enabled": false,
+                              "x": 16,
+                              "width": 24
+                            },
+                            "KLDIv": {
+                              "content": "Quintal"
+                            },
+                            "IvIeY": {
+                              "content": "Trio Cajueiro"
+                            },
+                            "P0E4Oy": {
+                              "type": "frame",
+                              "id": "eFtdr",
+                              "name": "Barra de progresso",
+                              "width": 140,
+                              "height": 6,
+                              "fill": "$campo",
+                              "cornerRadius": 3,
+                              "clip": true,
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "Jo47r",
+                                  "name": "Baixado",
+                                  "width": 56,
+                                  "height": 6,
+                                  "fill": {
+                                    "type": "gradient",
+                                    "gradientType": "linear",
+                                    "enabled": true,
+                                    "rotation": 270,
+                                    "size": {
+                                      "height": 1
+                                    },
+                                    "colors": [
+                                      {
+                                        "color": "$destaque",
+                                        "position": 0
+                                      },
+                                      {
+                                        "color": "$destaque2",
+                                        "position": 1
+                                      }
+                                    ]
+                                  },
+                                  "cornerRadius": 3
+                                }
+                              ]
+                            },
+                            "s4llQ": {
+                              "content": "40%",
+                              "fill": "$tinta",
+                              "fontWeight": "700"
+                            }
+                          }
+                        },
+                        {
+                          "id": "kPx2L",
+                          "type": "ref",
+                          "ref": "t1tch",
+                          "name": "Céu de Barro",
+                          "width": "fill_container",
+                          "descendants": {
+                            "FljUQ": {
+                              "enabled": false
+                            },
+                            "bkTPR": {
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "design/exemplos/ceu-de-barro.png",
+                                "mode": "cover",
+                                "transform": [
+                                  1.6,
+                                  0,
+                                  0,
+                                  1.6,
+                                  -0.3,
+                                  -0.25
+                                ]
+                              }
+                            },
+                            "iZe8o": {
+                              "enabled": false,
+                              "x": 0,
+                              "width": 40
+                            },
+                            "KLDIv": {
+                              "content": "Céu de Barro"
+                            },
+                            "IvIeY": {
+                              "content": "Dito Amaral"
+                            },
+                            "P0E4Oy": {
+                              "enabled": false
+                            },
+                            "s4llQ": {
+                              "content": "Na fila"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "wbpKI",
+                      "name": "Restante da fila",
+                      "padding": [
+                        10,
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "LMaVf",
+                          "name": "Mais itens",
+                          "fill": "$tinta",
+                          "fontFamily": "$fonte",
+                          "fontSize": 13,
+                          "fontWeight": "700",
+                          "content": "Mais 3 músicas na fila"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "G0TLe1",
+          "x": 1920,
+          "y": 920,
+          "name": "6 Baixados",
+          "theme": {
+            "modo": "claro"
+          },
+          "width": 880,
+          "height": 840,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "design/exemplos/fundo-de-tela.png",
+            "mode": "cover"
+          },
+          "justifyContent": "center",
+          "alignItems": "center",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "h5L34",
+              "name": "Janela",
+              "width": 560,
+              "effect": [
+                {
+                  "type": "shadow",
+                  "shadowType": "outer",
+                  "color": "#0A1F1B4D",
+                  "offset": {
+                    "x": 0,
+                    "y": 24
+                  },
+                  "blur": 60
+                },
+                {
+                  "type": "shadow",
+                  "shadowType": "outer",
+                  "color": "#0A1F1B26",
+                  "offset": {
+                    "x": 0,
+                    "y": 2
+                  },
+                  "blur": 8
+                }
+              ],
+              "stroke": "$borda",
+              "strokeWidth": 1,
+              "strokeAlignment": "outer",
+              "fill": "$janela",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "clip": true,
+              "children": [
+                {
+                  "id": "WetSz",
+                  "type": "ref",
+                  "ref": "MmsLr",
+                  "name": "Barra",
+                  "descendants": {
+                    "SRIYk": {
+                      "content": "Cole outro link do YouTube"
+                    },
+                    "rwkYS": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "A0P50L",
+                  "name": "Conteúdo",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "padding": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "DVajN",
+                      "name": "Cabeçalho vídeos",
+                      "width": "fill_container",
+                      "padding": [
+                        0,
+                        0,
+                        12,
+                        0
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ROEsr",
+                          "name": "Vídeos",
+                          "fill": "$tinta",
+                          "fontFamily": "$fonte",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "Vídeos"
+                        },
+                        {
+                          "type": "text",
+                          "id": "wMs7z",
+                          "name": "Total vídeos",
+                          "fill": "$tinta2",
+                          "fontFamily": "$fonte",
+                          "fontSize": 13,
+                          "fontWeight": "500",
+                          "content": "2 vídeos · 1,01 GB"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xtLQs",
+                      "name": "Grade de vídeos",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "t0cGwn",
+                          "name": "Vídeo Canastra",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "oHRIe",
+                              "name": "Miniatura",
+                              "width": "fill_container",
+                              "height": 142,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "design/exemplos/canastra.png",
+                                "mode": "cover"
+                              },
+                              "cornerRadius": 10
+                            },
+                            {
+                              "type": "frame",
+                              "id": "qAWyA",
+                              "name": "Legenda",
+                              "layout": "vertical",
+                              "gap": 3,
+                              "padding": [
+                                6,
+                                0,
+                                0,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "aDNjX",
+                                  "name": "Nome",
+                                  "fill": "$tinta",
+                                  "fontFamily": "$fonte",
+                                  "fontSize": 14,
+                                  "fontWeight": "600",
+                                  "content": "Serra da Canastra de bicicleta"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "fyLDR",
+                                  "name": "Dados",
+                                  "fill": "$tinta2",
+                                  "fontFamily": "$fonte",
+                                  "fontSize": 12,
+                                  "fontWeight": "500",
+                                  "content": "12:38 · 379 MB"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "vhZ7l",
+                          "name": "Vídeo Pão",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "UWHXn",
+                              "name": "Miniatura",
+                              "width": "fill_container",
+                              "height": 142,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "design/exemplos/pao.png",
+                                "mode": "cover"
+                              },
+                              "cornerRadius": 10
+                            },
+                            {
+                              "type": "frame",
+                              "id": "t0YAi",
+                              "name": "Legenda",
+                              "layout": "vertical",
+                              "gap": 3,
+                              "padding": [
+                                6,
+                                0,
+                                0,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "imVi0",
+                                  "name": "Nome",
+                                  "fill": "$tinta",
+                                  "fontFamily": "$fonte",
+                                  "fontSize": 14,
+                                  "fontWeight": "600",
+                                  "content": "Pão de fermentação natural"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "nTOY5",
+                                  "name": "Dados",
+                                  "fill": "$tinta2",
+                                  "fontFamily": "$fonte",
+                                  "fontSize": 12,
+                                  "fontWeight": "500",
+                                  "content": "21:04 · 632 MB"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "d7nbm",
+                      "name": "Cabeçalho músicas",
+                      "width": "fill_container",
+                      "padding": [
+                        24,
+                        0,
+                        8,
+                        0
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "cvBFa",
+                          "name": "Músicas",
+                          "fill": "$tinta",
+                          "fontFamily": "$fonte",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "Músicas"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Nkzcg",
+                          "name": "Total músicas",
+                          "fill": "$tinta2",
+                          "fontFamily": "$fonte",
+                          "fontSize": 13,
+                          "fontWeight": "500",
+                          "content": "6 músicas · 23 MB"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "k5vnak",
+                      "name": "Lista de músicas",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "id": "ZGosn",
+                          "type": "ref",
+                          "ref": "t1tch",
+                          "name": "Maré Mansa",
+                          "width": "fill_container",
+                          "descendants": {
+                            "FljUQ": {
+                              "enabled": false
+                            },
+                            "bkTPR": {
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "design/exemplos/mare-mansa.png",
+                                "mode": "cover",
+                                "transform": [
+                                  1.6,
+                                  0,
+                                  0,
+                                  1.6,
+                                  -0.3,
+                                  -0.25
+                                ]
+                              }
+                            },
+                            "KLDIv": {
+                              "content": "Maré Mansa"
+                            },
+                            "IvIeY": {
+                              "content": "Lia Moreno"
+                            },
+                            "P0E4Oy": {
+                              "content": "4:12"
+                            },
+                            "s4llQ": {
+                              "content": "4,0 MB"
+                            }
+                          }
+                        },
+                        {
+                          "id": "Z5wlZh",
+                          "type": "ref",
+                          "ref": "t1tch",
+                          "name": "Quintal",
+                          "width": "fill_container",
+                          "fill": "#00000000",
+                          "descendants": {
+                            "FljUQ": {
+                              "enabled": false
+                            },
+                            "bkTPR": {
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "design/exemplos/quintal.png",
+                                "mode": "cover",
+                                "transform": [
+                                  1.6,
+                                  0,
+                                  0,
+                                  1.6,
+                                  -0.3,
+                                  -0.25
+                                ]
+                              }
+                            },
+                            "KLDIv": {
+                              "content": "Quintal"
+                            },
+                            "IvIeY": {
+                              "content": "Trio Cajueiro"
+                            },
+                            "P0E4Oy": {
+                              "enabled": false
+                            },
+                            "s4llQ": {
+                              "id": "RdcrQ",
+                              "type": "ref",
+                              "ref": "HDzob",
+                              "name": "Mostrar no Finder"
+                            }
+                          }
+                        },
+                        {
+                          "id": "QjypP",
+                          "type": "ref",
+                          "ref": "t1tch",
+                          "name": "Céu de Barro",
+                          "width": "fill_container",
+                          "descendants": {
+                            "FljUQ": {
+                              "enabled": false
+                            },
+                            "bkTPR": {
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "design/exemplos/ceu-de-barro.png",
+                                "mode": "cover",
+                                "transform": [
+                                  1.6,
+                                  0,
+                                  0,
+                                  1.6,
+                                  -0.3,
+                                  -0.25
+                                ]
+                              }
+                            },
+                            "KLDIv": {
+                              "content": "Céu de Barro"
+                            },
+                            "IvIeY": {
+                              "content": "Dito Amaral"
+                            },
+                            "P0E4Oy": {
+                              "content": "5:06"
+                            },
+                            "s4llQ": {
+                              "content": "4,9 MB"
+                            }
+                          }
+                        },
+                        {
+                          "id": "MfGKf",
+                          "type": "ref",
+                          "ref": "t1tch",
+                          "name": "Linha do Trem",
+                          "width": "fill_container",
+                          "descendants": {
+                            "FljUQ": {
+                              "enabled": false
+                            },
+                            "bkTPR": {
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "design/exemplos/linha-do-trem.png",
+                                "mode": "cover",
+                                "transform": [
+                                  1.6,
+                                  0,
+                                  0,
+                                  1.6,
+                                  -0.3,
+                                  -0.25
+                                ]
+                              }
+                            },
+                            "KLDIv": {
+                              "content": "Linha do Trem"
+                            },
+                            "IvIeY": {
+                              "content": "Os Vizinhos do 12"
+                            },
+                            "P0E4Oy": {
+                              "content": "3:21"
+                            },
+                            "s4llQ": {
+                              "content": "3,2 MB"
+                            }
+                          }
+                        },
+                        {
+                          "id": "PoZ5d",
+                          "type": "ref",
+                          "ref": "t1tch",
+                          "name": "Café das Seis",
+                          "width": "fill_container",
+                          "descendants": {
+                            "FljUQ": {
+                              "enabled": false
+                            },
+                            "bkTPR": {
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "design/exemplos/cafe-das-seis.png",
+                                "mode": "cover",
+                                "transform": [
+                                  1.6,
+                                  0,
+                                  0,
+                                  1.6,
+                                  -0.3,
+                                  -0.25
+                                ]
+                              }
+                            },
+                            "KLDIv": {
+                              "content": "Café das Seis"
+                            },
+                            "IvIeY": {
+                              "content": "Bia Fontes"
+                            },
+                            "P0E4Oy": {
+                              "content": "2:54"
+                            },
+                            "s4llQ": {
+                              "content": "2,8 MB"
+                            }
+                          }
+                        },
+                        {
+                          "id": "KlfR8",
+                          "type": "ref",
+                          "ref": "t1tch",
+                          "name": "Vento Sul",
+                          "width": "fill_container",
+                          "descendants": {
+                            "FljUQ": {
+                              "enabled": false
+                            },
+                            "bkTPR": {
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "design/exemplos/vento-sul.png",
+                                "mode": "cover",
+                                "transform": [
+                                  1.6,
+                                  0,
+                                  0,
+                                  1.6,
+                                  -0.3,
+                                  -0.25
+                                ]
+                              }
+                            },
+                            "KLDIv": {
+                              "content": "Vento Sul"
+                            },
+                            "IvIeY": {
+                              "content": "Duo Restinga"
+                            },
+                            "P0E4Oy": {
+                              "content": "4:47"
+                            },
+                            "s4llQ": {
+                              "content": "4,6 MB"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Wjc1r",
+          "x": 0,
+          "y": 1840,
+          "name": "7 Link com problema",
+          "theme": {
+            "modo": "claro"
+          },
+          "width": 880,
+          "height": 840,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "design/exemplos/fundo-de-tela.png",
+            "mode": "cover"
+          },
+          "justifyContent": "center",
+          "alignItems": "center",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "js72Q",
+              "name": "Janela",
+              "width": 560,
+              "effect": [
+                {
+                  "type": "shadow",
+                  "shadowType": "outer",
+                  "color": "#0A1F1B4D",
+                  "offset": {
+                    "x": 0,
+                    "y": 24
+                  },
+                  "blur": 60
+                },
+                {
+                  "type": "shadow",
+                  "shadowType": "outer",
+                  "color": "#0A1F1B26",
+                  "offset": {
+                    "x": 0,
+                    "y": 2
+                  },
+                  "blur": 8
+                }
+              ],
+              "stroke": "$borda",
+              "strokeWidth": 1,
+              "strokeAlignment": "outer",
+              "fill": "$janela",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "clip": true,
+              "children": [
+                {
+                  "id": "KysGy",
+                  "type": "ref",
+                  "ref": "MmsLr",
+                  "name": "Barra",
+                  "justifyContent": "space_between",
+                  "descendants": {
+                    "sb99K": {
+                      "type": "frame",
+                      "id": "L4OEC",
+                      "name": "Título da janela",
+                      "width": "fill_container",
+                      "padding": [
+                        0,
+                        35,
+                        0,
+                        0
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "Mer0s",
+                          "name": "Letreiro Downly",
+                          "width": 64,
+                          "height": 18,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "marca/letreiro-escuro.png",
+                            "mode": "contain"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "LebgA",
+                  "name": "Conteúdo",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "padding": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "jQ76v",
+                      "name": "Área para soltar o link",
+                      "width": 520,
+                      "height": 292,
+                      "stroke": "#C9C9D8",
+                      "strokeWidth": 1.25,
+                      "strokeAlignment": "inner",
+                      "strokeDash": [
+                        6,
+                        5
+                      ],
+                      "fill": "$barra",
+                      "cornerRadius": 12,
+                      "layout": "vertical",
+                      "gap": 16,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "mxRy7",
+                          "name": "Alerta",
+                          "width": 36,
+                          "height": 36,
+                          "library": "lucide",
+                          "icon": "circle-alert",
+                          "fill": "$erro"
+                        },
+                        {
+                          "type": "text",
+                          "id": "TAjZj",
+                          "name": "Chamada",
+                          "fill": "$erro",
+                          "fontFamily": "$fonte",
+                          "fontSize": 22,
+                          "fontWeight": "700",
+                          "content": "Este vídeo é privado"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "EtUIk",
+                          "name": "Campo principal",
+                          "width": 400,
+                          "height": 44,
+                          "stroke": "$erro",
+                          "strokeWidth": 2,
+                          "strokeAlignment": "inner",
+                          "fill": "$janela",
+                          "cornerRadius": 11,
+                          "gap": 10,
+                          "padding": [
+                            0,
+                            5,
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "rU7Ag",
+                              "name": "Ícone de link",
+                              "width": 16,
+                              "height": 16,
+                              "library": "lucide",
+                              "icon": "link",
+                              "fill": "$tinta2"
+                            },
+                            {
+                              "type": "text",
+                              "id": "TgWoG",
+                              "name": "Exemplo",
+                              "width": "fill_container",
+                              "fill": "$tinta",
+                              "fontFamily": "$fonte",
+                              "fontSize": 14,
+                              "fontWeight": "500",
+                              "content": "youtube.com/watch?v=pR1vad0",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "id": "Gxr36",
+                              "type": "ref",
+                              "ref": "gE2g7",
+                              "name": "Colar",
+                              "height": 34,
+                              "cornerRadius": 8,
+                              "padding": [
+                                0,
+                                14
+                              ],
+                              "descendants": {
+                                "wq6Dd": {
+                                  "icon": "clipboard-paste"
+                                },
+                                "ZwHyh": {
+                                  "content": "Colar outro",
+                                  "fontSize": 13
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "s4EKg",
+                          "name": "Ajuda",
+                          "fill": "$tinta2",
+                          "fontFamily": "$fonte",
+                          "fontSize": 13,
+                          "fontWeight": "500",
+                          "content": "Quem publicou restringiu o acesso. Confira o link ou cole outro."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ekrbA",
+          "x": 960,
+          "y": 1840,
+          "name": "8 Modo escuro: baixar",
+          "theme": {
+            "modo": "escuro"
+          },
+          "width": 880,
+          "height": 840,
+          "fill": [
+            {
+              "type": "image",
+              "enabled": true,
+              "url": "design/exemplos/fundo-de-tela.png",
+              "mode": "cover"
+            },
+            "#12122BCC"
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "S3N1GV",
+              "name": "Janela",
+              "width": 560,
+              "effect": [
+                {
+                  "type": "shadow",
+                  "shadowType": "outer",
+                  "color": "#0A1F1B4D",
+                  "offset": {
+                    "x": 0,
+                    "y": 24
+                  },
+                  "blur": 60
+                },
+                {
+                  "type": "shadow",
+                  "shadowType": "outer",
+                  "color": "#0A1F1B26",
+                  "offset": {
+                    "x": 0,
+                    "y": 2
+                  },
+                  "blur": 8
+                }
+              ],
+              "stroke": "$borda",
+              "strokeWidth": 1,
+              "strokeAlignment": "outer",
+              "fill": "$janela",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "clip": true,
+              "children": [
+                {
+                  "id": "aAHVx",
+                  "type": "ref",
+                  "ref": "MmsLr",
+                  "name": "Barra",
+                  "descendants": {
+                    "SRIYk": {
+                      "fill": "$tinta",
+                      "content": "youtube.com/watch?v=cN4sTra7Bk0"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "N7NJW",
+                  "name": "Conteúdo",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "padding": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "s6vPk",
+                      "name": "Prévia",
+                      "width": 520,
+                      "height": 292,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "design/exemplos/canastra.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 12,
+                      "layout": "none",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "oAZSQ",
+                          "x": 462,
+                          "y": 258,
+                          "name": "Duração",
+                          "width": 48,
+                          "height": 24,
+                          "fill": "#000000B8",
+                          "cornerRadius": 6,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "O2zPP",
+                              "name": "Tempo",
+                              "fill": "#FFFFFF",
+                              "fontFamily": "$fonte",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "content": "12:38"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "lSGnC",
+                      "name": "Sobre o vídeo",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 5,
+                      "padding": [
+                        16,
+                        0,
+                        20,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "IzkTK",
+                          "name": "Título",
+                          "width": "fill_container",
+                          "fill": "$tinta",
+                          "fontFamily": "$fonte",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "Serra da Canastra de bicicleta: 3 dias no chapadão",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "XdzDj",
+                          "name": "Canal e duração",
+                          "width": "fill_container",
+                          "fill": "$tinta2",
+                          "fontFamily": "$fonte",
+                          "fontSize": 13,
+                          "fontWeight": "500",
+                          "content": "Pedal Aberto · publicado em 4 de dezembro",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "CU8mz",
+                      "type": "ref",
+                      "ref": "QAsQp",
+                      "name": "Tipo",
+                      "width": "fill_container",
+                      "variant": {
+                        "modo": "video"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "lzmCG",
+                      "name": "Qualidades",
+                      "width": "fill_container",
+                      "gap": 11,
+                      "padding": [
+                        12,
+                        0,
+                        20,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "id": "D6PV6",
+                          "type": "ref",
+                          "ref": "Y5uRX",
+                          "name": "Qualidade 4K",
+                          "width": "fill_container",
+                          "variant": {
+                            "selecionada": "nao"
+                          },
+                          "descendants": {
+                            "d4xn5e": {
+                              "content": "4K"
+                            },
+                            "VrIWb": {
+                              "content": "1,7 GB"
+                            },
+                            "Sd4Jy": {
+                              "content": "Para telas grandes"
+                            }
+                          }
+                        },
+                        {
+                          "id": "bTRkz",
+                          "type": "ref",
+                          "ref": "Y5uRX",
+                          "name": "Qualidade 1080p",
+                          "width": "fill_container",
+                          "variant": {
+                            "selecionada": "sim"
+                          },
+                          "descendants": {
+                            "gDUZy": {
+                              "content": "1080p"
+                            },
+                            "s7pRj": {
+                              "content": "379 MB"
+                            },
+                            "wavEy": {
+                              "content": "Full HD"
+                            }
+                          }
+                        },
+                        {
+                          "id": "vM8Cd",
+                          "type": "ref",
+                          "ref": "Y5uRX",
+                          "name": "Qualidade 720p",
+                          "width": "fill_container",
+                          "variant": {
+                            "selecionada": "nao"
+                          },
+                          "descendants": {
+                            "d4xn5e": {
+                              "content": "720p"
+                            },
+                            "VrIWb": {
+                              "content": "190 MB"
+                            },
+                            "Sd4Jy": {
+                              "content": "Ocupa menos"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rQC5z",
+                      "name": "Rodapé",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "x2igMq",
+                          "name": "Destino",
+                          "gap": 7,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "cIrNo",
+                              "name": "Ícone pasta",
+                              "width": 16,
+                              "height": 16,
+                              "library": "lucide",
+                              "icon": "folder",
+                              "fill": "$tinta2"
+                            },
+                            {
+                              "type": "text",
+                              "id": "eA2j6",
+                              "name": "Texto destino",
+                              "fill": "$tinta2",
+                              "fontFamily": "$fonte",
+                              "fontSize": 13,
+                              "fontWeight": "500",
+                              "content": "Salvar em"
+                            },
+                            {
+                              "type": "text",
+                              "id": "NJyEU",
+                              "name": "Pasta",
+                              "fill": "$tinta",
+                              "fontFamily": "$fonte",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "content": "Filmes"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "dWeEJ",
+                              "name": "Trocar pasta",
+                              "width": 14,
+                              "height": 14,
+                              "library": "lucide",
+                              "icon": "chevron-down",
+                              "fill": "$tinta2"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "kXlnQ",
+                          "type": "ref",
+                          "ref": "gE2g7",
+                          "name": "Baixar",
+                          "descendants": {
+                            "ZwHyh": {
+                              "content": "Baixar vídeo"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "KolaL",
+          "x": 1920,
+          "y": 1840,
+          "name": "9 Modo escuro: baixando",
+          "theme": {
+            "modo": "escuro"
+          },
+          "width": 880,
+          "height": 840,
+          "fill": [
+            {
+              "type": "image",
+              "enabled": true,
+              "url": "design/exemplos/fundo-de-tela.png",
+              "mode": "cover"
+            },
+            "#12122BCC"
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "JaFnn",
+              "name": "Janela",
+              "width": 560,
+              "effect": [
+                {
+                  "type": "shadow",
+                  "shadowType": "outer",
+                  "color": "#0A1F1B4D",
+                  "offset": {
+                    "x": 0,
+                    "y": 24
+                  },
+                  "blur": 60
+                },
+                {
+                  "type": "shadow",
+                  "shadowType": "outer",
+                  "color": "#0A1F1B26",
+                  "offset": {
+                    "x": 0,
+                    "y": 2
+                  },
+                  "blur": 8
+                }
+              ],
+              "stroke": "$borda",
+              "strokeWidth": 1,
+              "strokeAlignment": "outer",
+              "fill": "$janela",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "clip": true,
+              "children": [
+                {
+                  "id": "DcRky",
+                  "type": "ref",
+                  "ref": "MmsLr",
+                  "name": "Barra",
+                  "descendants": {
+                    "SRIYk": {
+                      "content": "Cole outro link do YouTube"
+                    },
+                    "rwkYS": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "sStv5",
+                  "name": "Conteúdo",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "padding": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "oY1Ox",
+                      "name": "Vídeo baixando",
+                      "width": 520,
+                      "height": 292,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "design/exemplos/canastra.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 12,
+                      "layout": "none",
+                      "clip": true
+                    },
+                    {
+                      "type": "frame",
+                      "id": "O5Jtyi",
+                      "name": "Progresso do vídeo",
+                      "width": "fill_container",
+                      "padding": [
+                        16,
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Agc8E",
+                          "name": "Barra de progresso",
+                          "width": 520,
+                          "height": 8,
+                          "fill": "$campo",
+                          "cornerRadius": 4,
+                          "clip": true,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "nE3R4",
+                              "name": "Baixado",
+                              "width": 333,
+                              "height": 8,
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "rotation": 270,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "$destaque",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "$destaque2",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "cornerRadius": 4
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "sYaue",
+                      "name": "Andamento",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "padding": [
+                        12,
+                        0,
+                        18,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "CH1ao",
+                          "name": "Porcentagem",
+                          "fill": "$tinta",
+                          "fontFamily": "$fonte",
+                          "fontSize": 32,
+                          "fontWeight": "700",
+                          "letterSpacing": -0.8,
+                          "content": "64%"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "NWxwy",
+                          "name": "Detalhes",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Ki95W",
+                              "name": "Título",
+                              "fill": "$tinta",
+                              "fontFamily": "$fonte",
+                              "fontSize": 15,
+                              "fontWeight": "700",
+                              "content": "Serra da Canastra de bicicleta"
+                            },
+                            {
+                              "type": "text",
+                              "id": "A6U6gR",
+                              "name": "Tempo restante",
+                              "fill": "$tinta2",
+                              "fontFamily": "$fonte",
+                              "fontSize": 13,
+                              "fontWeight": "500",
+                              "content": "243 de 379 MB · faltam 16 segundos"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "y5aYI",
+                          "name": "Pausar",
+                          "width": 34,
+                          "height": 34,
+                          "fill": "$campo",
+                          "cornerRadius": 17,
+                          "gap": 4,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "qAda0",
+                              "name": "Barra de pausa 1",
+                              "width": 3.5,
+                              "height": 12,
+                              "fill": "$tinta",
+                              "cornerRadius": 1
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "nnkPD",
+                              "name": "Barra de pausa 2",
+                              "width": 3.5,
+                              "height": 12,
+                              "fill": "$tinta",
+                              "cornerRadius": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Ygg3U",
+                          "name": "Cancelar",
+                          "width": 34,
+                          "height": 34,
+                          "fill": "$campo",
+                          "cornerRadius": 17,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "q4M0BX",
+                              "name": "Ícone Cancelar",
+                              "width": 16,
+                              "height": 16,
+                              "library": "lucide",
+                              "icon": "x",
+                              "fill": "$tinta"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rLBi8",
+                      "name": "Cabeçalho da fila",
+                      "width": "fill_container",
+                      "stroke": "$linha",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "strokeAlignment": "inner",
+                      "padding": [
+                        16,
+                        0,
+                        6,
+                        0
+                      ],
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "CDhkF",
+                          "name": "Playlist",
+                          "fill": "$tinta",
+                          "fontFamily": "$fonte",
+                          "fontSize": 13,
+                          "fontWeight": "700",
+                          "content": "Varanda Sessions"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ty0qL",
+                          "name": "Posição",
+                          "fill": "$tinta2",
+                          "fontFamily": "$fonte",
+                          "fontSize": 13,
+                          "fontWeight": "500",
+                          "content": "1 de 6 músicas prontas"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "fQMLC",
+                      "name": "Fila",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "id": "CkUyF",
+                          "type": "ref",
+                          "ref": "t1tch",
+                          "name": "Maré Mansa",
+                          "width": "fill_container",
+                          "descendants": {
+                            "FljUQ": {
+                              "enabled": false
+                            },
+                            "bkTPR": {
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "design/exemplos/mare-mansa.png",
+                                "mode": "cover",
+                                "transform": [
+                                  1.6,
+                                  0,
+                                  0,
+                                  1.6,
+                                  -0.3,
+                                  -0.25
+                                ]
+                              }
+                            },
+                            "KLDIv": {
+                              "content": "Maré Mansa"
+                            },
+                            "IvIeY": {
+                              "content": "Lia Moreno"
+                            },
+                            "P0E4Oy": {
+                              "enabled": false
+                            },
+                            "s4llQ": {
+                              "content": "Pronta",
+                              "fill": "$pronto",
+                              "fontWeight": "700"
+                            }
+                          }
+                        },
+                        {
+                          "id": "rBpxU",
+                          "type": "ref",
+                          "ref": "t1tch",
+                          "name": "Quintal",
+                          "width": "fill_container",
+                          "descendants": {
+                            "FljUQ": {
+                              "enabled": false
+                            },
+                            "bkTPR": {
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "design/exemplos/quintal.png",
+                                "mode": "cover",
+                                "transform": [
+                                  1.6,
+                                  0,
+                                  0,
+                                  1.6,
+                                  -0.3,
+                                  -0.25
+                                ]
+                              }
+                            },
+                            "iZe8o": {
+                              "enabled": false,
+                              "width": 24,
+                              "x": 16
+                            },
+                            "KLDIv": {
+                              "content": "Quintal"
+                            },
+                            "IvIeY": {
+                              "content": "Trio Cajueiro"
+                            },
+                            "P0E4Oy": {
+                              "type": "frame",
+                              "id": "fs5eU",
+                              "name": "Barra de progresso",
+                              "width": 140,
+                              "height": 6,
+                              "fill": "$campo",
+                              "cornerRadius": 3,
+                              "clip": true,
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "EA70n",
+                                  "name": "Baixado",
+                                  "width": 56,
+                                  "height": 6,
+                                  "fill": {
+                                    "type": "gradient",
+                                    "gradientType": "linear",
+                                    "enabled": true,
+                                    "rotation": 270,
+                                    "size": {
+                                      "height": 1
+                                    },
+                                    "colors": [
+                                      {
+                                        "color": "$destaque",
+                                        "position": 0
+                                      },
+                                      {
+                                        "color": "$destaque2",
+                                        "position": 1
+                                      }
+                                    ]
+                                  },
+                                  "cornerRadius": 3
+                                }
+                              ]
+                            },
+                            "s4llQ": {
+                              "fill": "$tinta",
+                              "content": "40%",
+                              "fontWeight": "700"
+                            }
+                          }
+                        },
+                        {
+                          "id": "e2RlX1",
+                          "type": "ref",
+                          "ref": "t1tch",
+                          "name": "Céu de Barro",
+                          "width": "fill_container",
+                          "descendants": {
+                            "FljUQ": {
+                              "enabled": false
+                            },
+                            "bkTPR": {
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "design/exemplos/ceu-de-barro.png",
+                                "mode": "cover",
+                                "transform": [
+                                  1.6,
+                                  0,
+                                  0,
+                                  1.6,
+                                  -0.3,
+                                  -0.25
+                                ]
+                              }
+                            },
+                            "iZe8o": {
+                              "enabled": false,
+                              "width": 40,
+                              "x": 0
+                            },
+                            "KLDIv": {
+                              "content": "Céu de Barro"
+                            },
+                            "IvIeY": {
+                              "content": "Dito Amaral"
+                            },
+                            "P0E4Oy": {
+                              "enabled": false
+                            },
+                            "s4llQ": {
+                              "content": "Na fila"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "l00wP",
+                      "name": "Restante da fila",
+                      "padding": [
+                        10,
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "qYX0t",
+                          "name": "Mais itens",
+                          "fill": "$tinta",
+                          "fontFamily": "$fonte",
+                          "fontSize": 13,
+                          "fontWeight": "700",
+                          "content": "Mais 3 músicas na fila"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "themes": {
+    "modo": [
+      "claro",
+      "escuro"
+    ]
+  },
+  "variables": {
+    "janela": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FFFFFF",
+          "theme": {
+            "modo": "claro"
+          }
+        },
+        {
+          "value": "#1C1C2E",
+          "theme": {
+            "modo": "escuro"
+          }
+        }
+      ]
+    },
+    "barra": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#F7F7FB",
+          "theme": {
+            "modo": "claro"
+          }
+        },
+        {
+          "value": "#252539",
+          "theme": {
+            "modo": "escuro"
+          }
+        }
+      ]
+    },
+    "campo": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#ECECF3",
+          "theme": {
+            "modo": "claro"
+          }
+        },
+        {
+          "value": "#36364E",
+          "theme": {
+            "modo": "escuro"
+          }
+        }
+      ]
+    },
+    "tinta": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#25253D",
+          "theme": {
+            "modo": "claro"
+          }
+        },
+        {
+          "value": "#F5F5FA",
+          "theme": {
+            "modo": "escuro"
+          }
+        }
+      ]
+    },
+    "tinta2": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#5F5F78",
+          "theme": {
+            "modo": "claro"
+          }
+        },
+        {
+          "value": "#ABABC2",
+          "theme": {
+            "modo": "escuro"
+          }
+        }
+      ]
+    },
+    "linha": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#E4E4ED",
+          "theme": {
+            "modo": "claro"
+          }
+        },
+        {
+          "value": "#36364C",
+          "theme": {
+            "modo": "escuro"
+          }
+        }
+      ]
+    },
+    "destaque": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FF6464",
+          "theme": {
+            "modo": "claro"
+          }
+        },
+        {
+          "value": "#FF7A6E",
+          "theme": {
+            "modo": "escuro"
+          }
+        }
+      ]
+    },
+    "sobreDestaque": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#25253D",
+          "theme": {
+            "modo": "claro"
+          }
+        },
+        {
+          "value": "#25253D",
+          "theme": {
+            "modo": "escuro"
+          }
+        }
+      ]
+    },
+    "destaqueSuave": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FFF2ED",
+          "theme": {
+            "modo": "claro"
+          }
+        },
+        {
+          "value": "#3B2A38",
+          "theme": {
+            "modo": "escuro"
+          }
+        }
+      ]
+    },
+    "segmento": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FFFFFF",
+          "theme": {
+            "modo": "claro"
+          }
+        },
+        {
+          "value": "#5A5A76",
+          "theme": {
+            "modo": "escuro"
+          }
+        }
+      ]
+    },
+    "veu": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FFFFFF8C",
+          "theme": {
+            "modo": "claro"
+          }
+        },
+        {
+          "value": "#1C1C2E99",
+          "theme": {
+            "modo": "escuro"
+          }
+        }
+      ]
+    },
+    "borda": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#00000024",
+          "theme": {
+            "modo": "claro"
+          }
+        },
+        {
+          "value": "#FFFFFF2E",
+          "theme": {
+            "modo": "escuro"
+          }
+        }
+      ]
+    },
+    "fonte": {
+      "type": "string",
+      "value": "Quicksand"
+    },
+    "erro": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#B01640",
+          "theme": {
+            "modo": "claro"
+          }
+        },
+        {
+          "value": "#FF8FA3",
+          "theme": {
+            "modo": "escuro"
+          }
+        }
+      ]
+    },
+    "destaque2": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FFB347",
+          "theme": {
+            "modo": "claro"
+          }
+        },
+        {
+          "value": "#FFB347",
+          "theme": {
+            "modo": "escuro"
+          }
+        }
+      ]
+    },
+    "pronto": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#0C7D70",
+          "theme": {
+            "modo": "claro"
+          }
+        },
+        {
+          "value": "#3DD6C0",
+          "theme": {
+            "modo": "escuro"
+          }
+        }
+      ]
+    }
+  },
+  "fileToken": "cd7fd7f1-9c8f-4f7b-92dd-c3b2597cedd4"
+}

@@ -1,0 +1,135 @@
+# Projeto do Downly gerado pelo XcodeGen.
+# Gere de novo com: /opt/homebrew/bin/xcodegen generate --spec project.yml
+name: Downly
+
+options:
+  bundleIdPrefix: com.downly
+  deploymentTarget:
+    macOS: "15.0"
+  developmentLanguage: pt-BR
+  createIntermediateGroups: true
+  groupSortPosition: top
+
+packages:
+  DownlyCore:
+    path: DownlyCore
+  # Agentes de IA (MCP): o lado do app (DownlyAgents) e o downly-mcp. Veja DownlyMCP/README.md.
+  DownlyMCP:
+    path: DownlyMCP
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    MACOSX_DEPLOYMENT_TARGET: "15.0"
+    ARCHS: arm64
+    ONLY_ACTIVE_ARCH: YES
+    DEAD_CODE_STRIPPING: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+    SWIFT_TREAT_WARNINGS_AS_ERRORS: NO
+    GCC_TREAT_WARNINGS_AS_ERRORS: NO
+
+targets:
+  Downly:
+    type: application
+    platform: macOS
+    sources:
+      - path: Downly
+      # Textos das licenças das ferramentas embutidas, mostrados em Ajustes > Sobre e licenças.
+      - path: Ferramentas/licencas
+        buildPhase: resources
+    dependencies:
+      - package: DownlyCore
+      - package: DownlyMCP
+        product: DownlyAgents
+      # O programa que os agentes de IA abrem, em Contents/Helpers (como ffmpeg e deno).
+      - target: downly-mcp
+        copy:
+          destination: wrapper
+          subpath: Contents/Helpers
+        embed: true
+        # Assinado por DownlyMCP/assinar.sh, sem as entitlements que o Xcode põe em ferramentas.
+        codeSign: false
+    settings:
+      base:
+        PRODUCT_NAME: Downly
+        PRODUCT_BUNDLE_IDENTIFIER: com.downly.app
+        MARKETING_VERSION: "1.1.0"
+        CURRENT_PROJECT_VERSION: "2"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Downly
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+        INFOPLIST_KEY_NSHumanReadableCopyright: ""
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS: YES
+        # Distribuição fora da App Store: sem sandbox, com hardened runtime.
+        ENABLE_APP_SANDBOX: NO
+        ENABLE_HARDENED_RUNTIME: YES
+        # Assinatura local ad hoc ("Sign to Run Locally"), sem time de desenvolvedor.
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: "-"
+        ENABLE_PREVIEWS: YES
+        # O script das ferramentas escreve dentro do .app; com o sandbox de scripts ligado o
+        # Xcode bloqueia.
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+      configs:
+        Release:
+          # Sem `com.apple.security.get-task-allow` no Release: o Xcode só o injeta para depurar.
+          # Com ele, qualquer processo do usuário poderia pegar a porta de tarefa do Downly, e a
+          # notarização recusa. Para rodar os testes em Release, passe
+          # CODE_SIGN_INJECT_BASE_ENTITLEMENTS=YES na linha de comando (veja o README).
+          CODE_SIGN_INJECT_BASE_ENTITLEMENTS: NO
+    postBuildScripts:
+      # Copia yt-dlp, ffmpeg, ffprobe e deno de Ferramentas/bin para o bundle e assina cada um.
+      # Para o build com "error:" se Ferramentas/preparar.sh não foi executado.
+      - name: Ferramentas embutidas
+        script: '"$SRCROOT/Ferramentas/assinar.sh"'
+        basedOnDependencyAnalysis: false
+      # Assina o downly-mcp (agentes de IA) já copiado em Contents/Helpers.
+      - name: Assinar downly-mcp
+        script: '"$SRCROOT/DownlyMCP/assinar.sh"'
+        basedOnDependencyAnalysis: false
+
+  # downly-mcp: fala o protocolo MCP com o agente e repassa os pedidos ao app pelo socket.
+  downly-mcp:
+    type: tool
+    platform: macOS
+    sources:
+      - path: DownlyMCP/Sources/downly-mcp
+    settings:
+      base:
+        PRODUCT_NAME: downly-mcp
+        # Quem assina é DownlyMCP/assinar.sh, dentro do app (veja lá o motivo).
+        CODE_SIGNING_ALLOWED: NO
+        SKIP_INSTALL: YES
+
+  DownlyTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: DownlyTests
+    dependencies:
+      - target: Downly
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.downly.app.tests
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: "-"
+
+schemes:
+  Downly:
+    build:
+      targets:
+        Downly: all
+        DownlyTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      gatherCoverageData: false
+      targets:
+        - name: DownlyTests
+    archive:
+      config: Release

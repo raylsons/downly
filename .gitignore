@@ -1,0 +1,9 @@
+.DS_Store
+DerivedData/
+build/
+.build/
+xcuserdata/
+*.xcuserstate
+
+# Capturas de teste: 200 MB de PNGs que só servem no Mac de desenvolvimento.
+app/Capturas/**/*.png

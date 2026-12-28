@@ -1,0 +1,4 @@
+# Binários gerados por preparar.sh e downloads conferidos.
+bin/
+.cache/
+.preparando.*

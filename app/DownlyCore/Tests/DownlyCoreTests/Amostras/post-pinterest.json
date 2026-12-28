@@ -1,0 +1,72 @@
+{
+ "_type": "video",
+ "id": "664281013778109217",
+ "title": "Origami",
+ "description": "| Бумажные поделки, Бумажное ремесло, Бумага",
+ "duration": 57.7,
+ "upload_date": "20200625",
+ "thumbnail": "https://exemplo.com/miniatura.jpg",
+ "extractor_key": "Pinterest",
+ "webpage_url": "https://www.pinterest.com/pin/664281013778109217/",
+ "formats": [
+  {
+   "format_id": "V_HLSV4-501",
+   "ext": "mp4",
+   "protocol": "m3u8_native",
+   "vcodec": "avc1.4d4020",
+   "acodec": "mp4a.40.2",
+   "width": 240,
+   "height": 424,
+   "tbr": 501.261
+  },
+  {
+   "format_id": "V_HLSV4-781",
+   "ext": "mp4",
+   "protocol": "m3u8_native",
+   "vcodec": "avc1.4d4020",
+   "acodec": "mp4a.40.2",
+   "width": 360,
+   "height": 640,
+   "tbr": 781.059
+  },
+  {
+   "format_id": "V_HLSV4-1123",
+   "ext": "mp4",
+   "protocol": "m3u8_native",
+   "vcodec": "avc1.4d4020",
+   "acodec": "mp4a.40.2",
+   "width": 480,
+   "height": 852,
+   "tbr": 1123.353
+  },
+  {
+   "format_id": "V_HLSV4-1613",
+   "ext": "mp4",
+   "protocol": "m3u8_native",
+   "vcodec": "avc1.4d4020",
+   "acodec": "mp4a.40.2",
+   "width": 640,
+   "height": 1136,
+   "tbr": 1613.093
+  },
+  {
+   "format_id": "V_HLSV4-2460",
+   "ext": "mp4",
+   "protocol": "m3u8_native",
+   "vcodec": "avc1.64001f",
+   "acodec": "mp4a.40.2",
+   "width": 720,
+   "height": 1280,
+   "tbr": 2460.275
+  },
+  {
+   "format_id": "V_720P",
+   "ext": "mp4",
+   "protocol": "https",
+   "width": 1080,
+   "height": 1920,
+   "tbr": null,
+   "filesize_approx": null
+  }
+ ]
+}

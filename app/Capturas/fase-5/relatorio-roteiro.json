@@ -1,0 +1,54 @@
+{
+  "falhas" : [
+
+  ],
+  "ok" : true,
+  "passos" : [
+    {
+      "aparencia" : "claro",
+      "passo" : "foco",
+      "responder" : "KeyViewProxy",
+      "segundos" : 4.2000000000000002
+    },
+    {
+      "aparencia" : "escuro",
+      "passo" : "foco",
+      "responder" : "KeyViewProxy",
+      "segundos" : 4.7000000000000002
+    },
+    {
+      "aviso" : "Pode não caber no disco: Precisa de cerca de 1,55 GB e o disco de destino tem 900 MB livres. Libere espaço ou escolha outra pasta.",
+      "passo" : "espaço 4K",
+      "segundos" : 5
+    },
+    {
+      "aviso" : "Pode não caber no disco: Precisa de cerca de 834 MB e o disco de destino tem 900 MB livres, dos quais cerca de 154 MB vão para os downloads em andamento. Libere espaço ou escolha outra pasta.",
+      "passo" : "espaço com downloads",
+      "reservado" : 154186300,
+      "segundos" : 20.699999999999999
+    },
+    {
+      "abriuNoEscuro" : true,
+      "comparacoes" : [
+        {
+          "modo" : "escuro",
+          "pixels" : 542640,
+          "pixelsDiferentes" : 0
+        },
+        {
+          "modo" : "claro",
+          "pixels" : 542640,
+          "pixelsDiferentes" : 0
+        }
+      ],
+      "passo" : "troca de aparência ao vivo",
+      "segundos" : 40.700000000000003
+    },
+    {
+      "passo" : "capturas",
+      "segundos" : 41.799999999999997,
+      "total" : 35
+    }
+  ],
+  "terminou" : true
+}

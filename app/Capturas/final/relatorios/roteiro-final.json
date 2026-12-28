@@ -1,0 +1,62 @@
+{
+  "falhas" : [
+
+  ],
+  "ok" : true,
+  "passos" : [
+    {
+      "falhas" : [
+        "Serra da Canastra de bicicleta: Sem internet. Confira a conexão e tente de novo.",
+        "Quintal: Sem internet. Confira a conexão e tente de novo."
+      ],
+      "itens" : [
+        "Serra da Canastra de bicicleta: failed",
+        "Quintal: failed (grupo)",
+        "Céu de Barro: paused (grupo)",
+        "Linha do Trem: paused (grupo)"
+      ],
+      "parciaisGuardados" : [
+        true,
+        true
+      ],
+      "passo" : "reaberto",
+      "segundos" : 0,
+      "tela" : "downloads"
+    },
+    {
+      "estados" : [
+        "Serra da Canastra de bicicleta: paused",
+        "Quintal: paused",
+        "Céu de Barro: paused",
+        "Linha do Trem: paused"
+      ],
+      "passo" : "bloqueio",
+      "pausouTudo" : true,
+      "segundos" : 2.2999999999999998
+    },
+    {
+      "estados" : [
+        "Serra da Canastra de bicicleta: running",
+        "Quintal: running",
+        "Céu de Barro: waiting",
+        "Linha do Trem: waiting"
+      ],
+      "passo" : "continuar tudo",
+      "segundos" : 3.2000000000000002,
+      "voltou" : true
+    },
+    {
+      "escolherOutraPasta" : true,
+      "passo" : "pasta sumida",
+      "segundos" : 4,
+      "texto" : "A pasta “Vídeos do passeio” sumiu. Escolha outra pasta."
+    },
+    {
+      "arquivo" : "\/tmp\/downly-5d\/run-final\/destino\/Outra pasta\/Serra da Canastra de bicicleta.mp4",
+      "passo" : "outra pasta",
+      "pastaMostrada" : "Outra pasta",
+      "segundos" : 5.2999999999999998
+    }
+  ],
+  "terminou" : true
+}

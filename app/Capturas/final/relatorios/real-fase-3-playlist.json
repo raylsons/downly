@@ -1,0 +1,87 @@
+{
+  "falhas" : [
+    "tempo esgotado esperando item da playlist baixando"
+  ],
+  "ok" : false,
+  "passos" : [
+    {
+      "indisponiveis" : [
+
+      ],
+      "itens" : 18,
+      "passo" : "playlist",
+      "segundos" : 1.3,
+      "titulo" : "Blender Open Movies"
+    },
+    {
+      "itens" : 3,
+      "passo" : "baixar playlist",
+      "segundos" : 2.5,
+      "total" : 3
+    },
+    {
+      "outrosAndando" : 0,
+      "passo" : "item com falha",
+      "segundos" : 185.19999999999999,
+      "titulo" : "The Daily Dweebs - 8K UHD Stereoscopic 3D"
+    },
+    {
+      "arquivos" : [
+        {
+          "arquivo" : "Blender Studio, Blender - OVERGROWN - Blender Feature Film (Teaser).m4a",
+          "capa" : "720×720",
+          "capaQuadrada" : true,
+          "codecDeAudio" : "aac ",
+          "kbps" : 127.99996948242188,
+          "tags" : [
+            "OVERGROWN - Blender Feature Film (Teaser)",
+            "Blender Studio, Blender",
+            ""
+          ],
+          "temCapa" : true,
+          "tocavel" : true
+        },
+        {
+          "arquivo" : "Blender Studio - The Daily Dweebs - 8K UHD Stereoscopic 3D.m4a",
+          "capa" : "720×720",
+          "capaQuadrada" : true,
+          "codecDeAudio" : "aac ",
+          "kbps" : 127.99995422363281,
+          "tags" : [
+            "The Daily Dweebs - 8K UHD Stereoscopic 3D",
+            "Blender Studio",
+            ""
+          ],
+          "temCapa" : true,
+          "tocavel" : true
+        },
+        {
+          "arquivo" : "Blender - \"Caminandes 2 - Gran Dillama\" - Blender Animated Short.m4a",
+          "capa" : "720×720",
+          "capaQuadrada" : true,
+          "codecDeAudio" : "aac ",
+          "kbps" : 127.99998474121094,
+          "tags" : [
+            "\"Caminandes 2: Gran Dillama\" - Blender Animated Short",
+            "Blender",
+            ""
+          ],
+          "temCapa" : true,
+          "tocavel" : true
+        }
+      ],
+      "grupo" : "3 de 3 músicas prontas",
+      "passo" : "playlist pronta",
+      "processosFilhos" : 0,
+      "registros" : 6,
+      "segundos" : 188.30000000000001
+    },
+    {
+      "filhosAntes" : 3,
+      "itens" : 3,
+      "passo" : "sair durante a playlist",
+      "segundos" : 193.80000000000001
+    }
+  ],
+  "terminou" : true
+}

@@ -1,0 +1,24 @@
+Testes "vermelhos" (só a API de antes da correção), rodados em 16/12/2026 às 22:18 antes de mudar o código.
+Núcleo: swift test --filter Vermelho. App: xcodebuild test -only-testing:DownlyTests/RevisaoVermelhoTests (Debug).
+
+V9: pasta recriada = true
+✘ V9 defeito 9: pasta de destino que sumiu é recriada (2 issues: a pasta foi recriada e o arquivo saiu da pasta de trabalho)
+V10: falhou com toolMissing(tool: "ffmpeg")
+✘ V10 defeito 1: arquivo pronto que não chegou ao destino é baixado de novo (sem ferramentas, tentar de novo falha em vez de só mover)
+V1: reaberto com 0 itens; parcial existe false
+✘ V1 defeito 1: avulso com falha volta ao reabrir (2 issues)
+V2: grupo reaberto com 2 de 3
+✘ V2 defeito 1: item de playlist com falha volta ao reabrir
+V3: parcial existe = false
+✘ V3 defeito 2: fila.json ilegível apaga parciais
+V4: reaberto com 0 de 1
+✘ V4 defeito 2: um item ilegível derruba a fila inteira
+V5: 300 imagens grandes guardadas
+✘ V5 defeito 3: miniaturas grandes ficam todas na memória
+V6: outro download: running(preparing)
+✘ V6 defeito 8: bloqueio só pausa o grupo; avulsos seguem
+V7: downly-testes-A81FECEB-DE9E-4D3B-BE69-F98E075CBE7D.plist existe = true
+✘ V7 defeito 11: preferências dos testes viram arquivo
+V8: autosave ["main"]
+✘ V8 defeito 11: janela grava a posição
+✘ Test run with 8 tests in 1 suite failed after 1.825 seconds with 9 issues.

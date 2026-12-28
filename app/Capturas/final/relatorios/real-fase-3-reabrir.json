@@ -1,0 +1,82 @@
+{
+  "falhas" : [
+
+  ],
+  "ok" : true,
+  "passos" : [
+    {
+      "grupos" : [
+        {
+          "estados" : [
+            "paused*",
+            "paused*",
+            "paused*"
+          ],
+          "tipo" : "music",
+          "titulo" : "Blender Open Movies"
+        }
+      ],
+      "passo" : "reabrir com grupo",
+      "segundos" : 0
+    },
+    {
+      "detalhe" : "Pausada quando o Downly fechou · 3,0 de 3,0 MB",
+      "passo" : "texto ao reabrir",
+      "segundos" : 0
+    },
+    {
+      "arquivo" : "Blender Studio - Coffee Run - Blender Open Movie.m4a",
+      "capa" : "720×720",
+      "capaQuadrada" : true,
+      "codecDeAudio" : "aac ",
+      "kbps" : 127.99998474121094,
+      "passo" : "retomado",
+      "segundos" : 4.5,
+      "tags" : [
+        "Coffee Run - Blender Open Movie",
+        "Blender Studio",
+        ""
+      ],
+      "temCapa" : true,
+      "tocavel" : true
+    },
+    {
+      "arquivo" : "Blender - Caminandes 3 - Llamigos.m4a",
+      "capa" : "720×720",
+      "capaQuadrada" : true,
+      "codecDeAudio" : "aac ",
+      "kbps" : 128.00296020507812,
+      "passo" : "retomado",
+      "segundos" : 4.5,
+      "tags" : [
+        "Caminandes 3: Llamigos",
+        "Blender",
+        ""
+      ],
+      "temCapa" : true,
+      "tocavel" : true
+    },
+    {
+      "arquivo" : "Blender - Glass Half - Blender animated cartoon.m4a",
+      "capa" : "720×720",
+      "capaQuadrada" : true,
+      "codecDeAudio" : "aac ",
+      "kbps" : 128.01002502441406,
+      "passo" : "retomado",
+      "segundos" : 8.4000000000000004,
+      "tags" : [
+        "Glass Half - Blender animated cartoon",
+        "Blender",
+        ""
+      ],
+      "temCapa" : true,
+      "tocavel" : true
+    },
+    {
+      "passo" : "reabrir fim",
+      "processosFilhos" : 0,
+      "segundos" : 8.4000000000000004
+    }
+  ],
+  "terminou" : true
+}

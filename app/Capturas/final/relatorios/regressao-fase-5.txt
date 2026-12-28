@@ -1,0 +1,75 @@
+Regressão do roteiro fase-5 (app Debug final) contra app/Capturas/fase-5, pixel a pixel em RGB, 16/12/2026.
+Diferenças de 0 ou 1 pixel acima de 8 níveis são suavização de texto.
+
+DIFERE 1-arrastando-link-claro.png: 0 px (> 8 níveis) em (809, 536, 833, 570)
+DIFERE 1-arrastando-link-escuro.png: 0 px (> 8 níveis) em (809, 536, 833, 570)
+DIFERE 1-inicial-claro.png: 0 px (> 8 níveis) em (809, 536, 833, 570)
+DIFERE 1-inicial-escuro.png: 0 px (> 8 níveis) em (809, 536, 833, 570)
+igual  2-lendo-o-link-claro.png
+igual  2-lendo-o-link-escuro.png
+igual  2-oferta-de-playlist-claro.png
+igual  2-oferta-de-playlist-escuro.png
+igual  2-previa-espaco-com-downloads-em-andamento-claro.png
+igual  2-previa-espaco-com-downloads-em-andamento-escuro.png
+igual  2-previa-pode-nao-caber-claro.png
+igual  2-previa-pode-nao-caber-escuro.png
+igual  2-previa-video-aumentar-contraste-claro.png
+igual  2-previa-video-aumentar-contraste-escuro.png
+igual  2-previa-video-claro.png
+igual  2-previa-video-escuro.png
+igual  2-previa-video-foco-no-teclado-claro.png
+igual  2-previa-video-foco-no-teclado-escuro.png
+igual  2-previa-video-tela-baixa-claro.png
+igual  2-previa-video-tela-baixa-escuro.png
+igual  3-previa-musica-claro.png
+igual  3-previa-musica-escuro.png
+DIFERE 3-previa-musica-tela-baixa-claro.png: 73373 px (> 8 níveis) em (0, 848, 1120, 974)
+DIFERE 3-previa-musica-tela-baixa-escuro.png: 73559 px (> 8 níveis) em (0, 848, 1120, 974)
+igual  4-playlist-claro.png
+igual  4-playlist-escuro.png
+igual  4-playlist-tela-baixa-claro.png
+igual  4-playlist-tela-baixa-escuro.png
+igual  5-download-pausado-claro.png
+igual  5-download-pausado-escuro.png
+igual  5-downloads-aumentar-contraste-claro.png
+igual  5-downloads-aumentar-contraste-escuro.png
+igual  5-downloads-claro.png
+igual  5-downloads-escuro.png
+igual  5-downloads-grupo-expandido-claro.png
+igual  5-downloads-grupo-expandido-escuro.png
+igual  5-downloads-item-com-falha-claro.png
+igual  5-downloads-item-com-falha-escuro.png
+TAMANHO 6-baixados-arquivo-ausente-claro.png: (1120, 1556) -> (1120, 1358)
+TAMANHO 6-baixados-arquivo-ausente-escuro.png: (1120, 1556) -> (1120, 1358)
+TAMANHO 6-baixados-aumentar-contraste-claro.png: (1120, 1554) -> (1120, 1356)
+TAMANHO 6-baixados-aumentar-contraste-escuro.png: (1120, 1554) -> (1120, 1356)
+TAMANHO 6-baixados-claro.png: (1120, 1554) -> (1120, 1356)
+TAMANHO 6-baixados-escuro.png: (1120, 1554) -> (1120, 1356)
+TAMANHO 6-baixados-linha-com-mouse-claro.png: (1120, 1554) -> (1120, 1356)
+TAMANHO 6-baixados-linha-com-mouse-escuro.png: (1120, 1554) -> (1120, 1356)
+DIFERE 7-link-com-problema-claro.png: 0 px (> 8 níveis) em (733, 482, 757, 516)
+DIFERE 7-link-com-problema-escuro.png: 0 px (> 8 níveis) em (733, 482, 757, 516)
+DIFERE 7-sem-internet-claro.png: 0 px (> 8 níveis) em (526, 272, 593, 329)
+DIFERE 7-sem-internet-escuro.png: 0 px (> 8 níveis) em (526, 272, 593, 329)
+igual  7-youtube-mudou-claro.png
+igual  7-youtube-mudou-escuro.png
+DIFERE 8-ajustes-claro.png: 0 px (> 8 níveis) em (771, 1030, 796, 1175)
+DIFERE 8-ajustes-escuro.png: 0 px (> 8 níveis) em (771, 1030, 796, 1175)
+DIFERE 9-sobre-claro.png: 749 px (> 8 níveis) em (221, 98, 302, 121)
+DIFERE 9-sobre-escuro.png: 759 px (> 8 níveis) em (221, 98, 302, 121)
+igual  9-sobre-licenca-ffmpeg-claro.png
+igual  9-sobre-licenca-ffmpeg-escuro.png
+TAMANHO folha-de-contato-claro.png: (2992, 6169) -> (2992, 6117)
+TAMANHO folha-de-contato-escuro.png: (2992, 6169) -> (2992, 6117)
+TAMANHO textos-longos-baixados-claro.png: (1120, 1938) -> (1120, 1834)
+TAMANHO textos-longos-baixados-escuro.png: (1120, 1938) -> (1120, 1834)
+DIFERE textos-longos-downloads-claro.png: 0 px (> 8 níveis) em (145, 1124, 911, 1162)
+DIFERE textos-longos-downloads-escuro.png: 0 px (> 8 níveis) em (145, 1124, 913, 1162)
+DIFERE textos-longos-musica-emoji-e-arabe-claro.png: 1 px (> 8 níveis) em (41, 761, 1069, 806)
+DIFERE textos-longos-musica-emoji-e-arabe-escuro.png: 1 px (> 8 níveis) em (41, 761, 1069, 806)
+DIFERE textos-longos-previa-emoji-e-arabe-claro.png: 1 px (> 8 níveis) em (41, 761, 1069, 806)
+DIFERE textos-longos-previa-emoji-e-arabe-escuro.png: 1 px (> 8 níveis) em (41, 761, 1069, 806)
+igual  textos-longos-previa-titulo-enorme-sem-canal-3-horas-claro.png
+igual  textos-longos-previa-titulo-enorme-sem-canal-3-horas-escuro.png
+igual  textos-longos-previa-titulo-sem-espacos-claro.png
+igual  textos-longos-previa-titulo-sem-espacos-escuro.png

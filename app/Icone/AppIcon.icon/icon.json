@@ -1,0 +1,46 @@
+{
+  "fill": {
+    "automatic-gradient": "extended-srgb:0.96863,0.96863,0.98431,1.00000"
+  },
+  "groups": [
+    {
+      "name": "Frente",
+      "layers": [
+        {
+          "image-name": "fita-da-frente.svg",
+          "name": "fita-da-frente"
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.35
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.0
+      }
+    },
+    {
+      "name": "Trás",
+      "layers": [
+        {
+          "image-name": "fita-de-tras.svg",
+          "name": "fita-de-tras"
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.35
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.0
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": [
+      "macOS"
+    ]
+  }
+}

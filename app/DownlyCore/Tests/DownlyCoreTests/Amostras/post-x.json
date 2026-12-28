@@ -1,0 +1,92 @@
+{
+ "_type": "video",
+ "id": "1790637589910654976",
+ "title": "Historic Vids - One of the most intense moments in history",
+ "description": "One of the most intense moments in history https://t.co/Zgzhvix8ES",
+ "uploader": "Historic Vids",
+ "duration": 15.488,
+ "upload_date": "20240515",
+ "thumbnail": "https://exemplo.com/miniatura.jpg",
+ "extractor_key": "Twitter",
+ "webpage_url": "https://x.com/historyinmemes/status/1790637656616943991",
+ "formats": [
+  {
+   "format_id": "hls-audio-32000-Audio",
+   "ext": "mp4",
+   "protocol": "m3u8_native",
+   "vcodec": "none",
+   "tbr": 32
+  },
+  {
+   "format_id": "hls-audio-64000-Audio",
+   "ext": "mp4",
+   "protocol": "m3u8_native",
+   "vcodec": "none",
+   "tbr": 64
+  },
+  {
+   "format_id": "hls-audio-128000-Audio",
+   "ext": "mp4",
+   "protocol": "m3u8_native",
+   "vcodec": "none",
+   "tbr": 128
+  },
+  {
+   "format_id": "http-288",
+   "ext": "mp4",
+   "protocol": "https",
+   "width": 272,
+   "height": 270,
+   "tbr": 288,
+   "filesize_approx": 557568
+  },
+  {
+   "format_id": "hls-191",
+   "ext": "mp4",
+   "protocol": "m3u8_native",
+   "vcodec": "avc1.4D400D",
+   "acodec": "none",
+   "width": 272,
+   "height": 270,
+   "tbr": 191.874
+  },
+  {
+   "format_id": "http-832",
+   "ext": "mp4",
+   "protocol": "https",
+   "width": 364,
+   "height": 360,
+   "tbr": 832,
+   "filesize_approx": 1610752
+  },
+  {
+   "format_id": "hls-343",
+   "ext": "mp4",
+   "protocol": "m3u8_native",
+   "vcodec": "avc1.4D4015",
+   "acodec": "none",
+   "width": 364,
+   "height": 360,
+   "tbr": 343.101
+  },
+  {
+   "format_id": "http-2176",
+   "ext": "mp4",
+   "protocol": "https",
+   "width": 728,
+   "height": 720,
+   "tbr": 2176,
+   "filesize_approx": 4212736
+  },
+  {
+   "format_id": "hls-716",
+   "ext": "mp4",
+   "protocol": "m3u8_native",
+   "vcodec": "avc1.64001F",
+   "acodec": "none",
+   "width": 728,
+   "height": 720,
+   "tbr": 716.185
+  }
+ ]
+}

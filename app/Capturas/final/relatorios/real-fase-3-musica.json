@@ -1,0 +1,82 @@
+{
+  "falhas" : [
+
+  ],
+  "ok" : true,
+  "passos" : [
+    {
+      "formatos" : [
+        "M4A 2,0 MB Som original original=true",
+        "MP3 ≈ 4,0 MB Toca em tudo original=false",
+        "WAV ≈ 24 MB Para edição original=false"
+      ],
+      "passo" : "prévia música",
+      "segundos" : 3.7999999999999998,
+      "sugerido" : [
+        "Monkeys Spinning Monkeys",
+        "Kevin MacLeod",
+        "25 Years (Volume 2)"
+      ],
+      "titulo" : "Monkeys Spinning Monkeys"
+    },
+    {
+      "arquivo" : "Kevin MacLeod - Macacos Girando.m4a",
+      "bytes" : 2072144,
+      "bytesDaFonte" : 2025774,
+      "capa" : "720×720",
+      "capaQuadrada" : true,
+      "codecDeAudio" : "aac ",
+      "kbps" : 128.02609252929688,
+      "passo" : "música M4A",
+      "segundos" : 15.199999999999999,
+      "semReconverter" : true,
+      "tags" : [
+        "Macacos Girando",
+        "Kevin MacLeod",
+        "Coletânea Downly"
+      ],
+      "temCapa" : true,
+      "tocavel" : true
+    },
+    {
+      "arquivo" : "Kevin MacLeod - Macacos Girando.mp3",
+      "bytes" : 4050815,
+      "capa" : "720×720",
+      "capaQuadrada" : true,
+      "codecDeAudio" : ".mp3",
+      "kbps" : 256,
+      "passo" : "música MP3",
+      "segundos" : 17.899999999999999,
+      "tags" : [
+        "Macacos Girando",
+        "Kevin MacLeod",
+        "Coletânea Downly"
+      ],
+      "temCapa" : true,
+      "tocavel" : true
+    },
+    {
+      "arquivo" : "Kevin MacLeod - Macacos Girando.wav",
+      "bytes" : 24082442,
+      "capa" : "720×720",
+      "capaQuadrada" : true,
+      "codecDeAudio" : "lpcm",
+      "kbps" : 0,
+      "passo" : "música WAV",
+      "segundos" : 20,
+      "tags" : [
+        "Macacos Girando",
+        "Kevin MacLeod",
+        "Coletânea Downly"
+      ],
+      "temCapa" : true,
+      "tocavel" : true
+    },
+    {
+      "passo" : "música fim",
+      "processosFilhos" : 0,
+      "segundos" : 20
+    }
+  ],
+  "terminou" : true
+}

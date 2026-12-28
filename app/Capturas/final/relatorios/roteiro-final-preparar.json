@@ -1,0 +1,27 @@
+{
+  "falhas" : [
+
+  ],
+  "ok" : true,
+  "passos" : [
+    {
+      "estados" : [
+        "Serra da Canastra de bicicleta: failed",
+        "Maré Mansa: completed",
+        "Quintal: failed",
+        "Céu de Barro: running",
+        "Linha do Trem: running"
+      ],
+      "grupo" : [
+        "3C50A6BD-09A7-4046-B3DE-B28BF8A61778",
+        "40CF1564-CFEE-444B-AB71-7C46AF70649A",
+        "24D1A636-84C9-4409-A96E-716ADAD71822",
+        "11B145C1-B6DA-4B64-9A23-9E8CE00378A2"
+      ],
+      "passo" : "preparado",
+      "segundos" : 2,
+      "video" : "3941663B-42D6-41F3-A71C-064337D88680"
+    }
+  ],
+  "terminou" : true
+}

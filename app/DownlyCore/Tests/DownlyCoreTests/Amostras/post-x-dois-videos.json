@@ -1,0 +1,199 @@
+{
+ "_type": "playlist",
+ "id": "1600649710662213632",
+ "title": "Jocelyn Laidlaw - How Kirstie Alley's tragic death inspired me to share more about my c...",
+ "description": "How Kirstie Alley's tragic death inspired me to share more about my cancer diagnosis. #colorectalcancer #cancerjourney #imnotaquitter https://t.co/LOTC1G911U",
+ "uploader": "Jocelyn Laidlaw",
+ "upload_date": "20221208",
+ "extractor_key": "Twitter",
+ "webpage_url": "https://x.com/i/status/1600649710662213632",
+ "playlist_count": 2,
+ "entries": [
+  {
+   "id": "1600649511827038209",
+   "title": "Jocelyn Laidlaw - How Kirstie Alley's tragic death inspired me to share more about my c... #1",
+   "description": "How Kirstie Alley's tragic death inspired me to share more about my cancer diagnosis. #colorectalcancer #cancerjourney #imnotaquitter https://t.co/LOTC1G911U",
+   "uploader": "Jocelyn Laidlaw",
+   "duration": 113.49,
+   "upload_date": "20221208",
+   "thumbnail": "https://exemplo.com/miniatura.jpg",
+   "extractor_key": "Twitter",
+   "webpage_url": "https://x.com/i/status/1600649710662213632",
+   "playlist_index": 1,
+   "playlist_count": 2,
+   "formats": [
+    {
+     "format_id": "hls-audio-32000-Audio",
+     "ext": "mp4",
+     "protocol": "m3u8_native",
+     "vcodec": "none",
+     "tbr": 32
+    },
+    {
+     "format_id": "hls-audio-64000-Audio",
+     "ext": "mp4",
+     "protocol": "m3u8_native",
+     "vcodec": "none",
+     "tbr": 64
+    },
+    {
+     "format_id": "hls-audio-128000-Audio",
+     "ext": "mp4",
+     "protocol": "m3u8_native",
+     "vcodec": "none",
+     "tbr": 128
+    },
+    {
+     "format_id": "http-632",
+     "ext": "mp4",
+     "protocol": "https",
+     "width": 320,
+     "height": 568,
+     "tbr": 632,
+     "filesize_approx": 8965710
+    },
+    {
+     "format_id": "hls-289",
+     "ext": "mp4",
+     "protocol": "m3u8_native",
+     "vcodec": "avc1.4D401E",
+     "acodec": "none",
+     "width": 320,
+     "height": 568,
+     "tbr": 289.454
+    },
+    {
+     "format_id": "http-950",
+     "ext": "mp4",
+     "protocol": "https",
+     "width": 480,
+     "height": 852,
+     "tbr": 950,
+     "filesize_approx": 13476937
+    },
+    {
+     "format_id": "hls-582",
+     "ext": "mp4",
+     "protocol": "m3u8_native",
+     "vcodec": "avc1.4D401F",
+     "acodec": "none",
+     "width": 480,
+     "height": 852,
+     "tbr": 582.29
+    },
+    {
+     "format_id": "http-2176",
+     "ext": "mp4",
+     "protocol": "https",
+     "width": 720,
+     "height": 1280,
+     "tbr": 2176,
+     "filesize_approx": 30869280
+    },
+    {
+     "format_id": "hls-1150",
+     "ext": "mp4",
+     "protocol": "m3u8_native",
+     "vcodec": "avc1.640028",
+     "acodec": "none",
+     "width": 720,
+     "height": 1280,
+     "tbr": 1150.383
+    }
+   ]
+  },
+  {
+   "id": "1600649511827013632",
+   "title": "Jocelyn Laidlaw - How Kirstie Alley's tragic death inspired me to share more about my c... #2",
+   "description": "How Kirstie Alley's tragic death inspired me to share more about my cancer diagnosis. #colorectalcancer #cancerjourney #imnotaquitter https://t.co/LOTC1G911U",
+   "uploader": "Jocelyn Laidlaw",
+   "duration": 102.226,
+   "upload_date": "20221208",
+   "thumbnail": "https://exemplo.com/miniatura.jpg",
+   "extractor_key": "Twitter",
+   "webpage_url": "https://x.com/i/status/1600649710662213632",
+   "playlist_index": 2,
+   "playlist_count": 2,
+   "formats": [
+    {
+     "format_id": "hls-audio-32000-Audio",
+     "ext": "mp4",
+     "protocol": "m3u8_native",
+     "vcodec": "none",
+     "tbr": 32
+    },
+    {
+     "format_id": "hls-audio-64000-Audio",
+     "ext": "mp4",
+     "protocol": "m3u8_native",
+     "vcodec": "none",
+     "tbr": 64
+    },
+    {
+     "format_id": "hls-audio-128000-Audio",
+     "ext": "mp4",
+     "protocol": "m3u8_native",
+     "vcodec": "none",
+     "tbr": 128
+    },
+    {
+     "format_id": "http-632",
+     "ext": "mp4",
+     "protocol": "https",
+     "width": 320,
+     "height": 568,
+     "tbr": 632,
+     "filesize_approx": 8075854
+    },
+    {
+     "format_id": "hls-285",
+     "ext": "mp4",
+     "protocol": "m3u8_native",
+     "vcodec": "avc1.4D401E",
+     "acodec": "none",
+     "width": 320,
+     "height": 568,
+     "tbr": 285.419
+    },
+    {
+     "format_id": "http-950",
+     "ext": "mp4",
+     "protocol": "https",
+     "width": 480,
+     "height": 852,
+     "tbr": 950,
+     "filesize_approx": 12139337
+    },
+    {
+     "format_id": "hls-575",
+     "ext": "mp4",
+     "protocol": "m3u8_native",
+     "vcodec": "avc1.4D401F",
+     "acodec": "none",
+     "width": 480,
+     "height": 852,
+     "tbr": 575.273
+    },
+    {
+     "format_id": "http-2176",
+     "ext": "mp4",
+     "protocol": "https",
+     "width": 720,
+     "height": 1280,
+     "tbr": 2176,
+     "filesize_approx": 27805472
+    },
+    {
+     "format_id": "hls-1161",
+     "ext": "mp4",
+     "protocol": "m3u8_native",
+     "vcodec": "avc1.640028",
+     "acodec": "none",
+     "width": 720,
+     "height": 1280,
+     "tbr": 1161.833
+    }
+   ]
+  }
+ ]
+}
